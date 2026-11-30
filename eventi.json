@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-26",
+ "aggiornato": "2026-11-30",
  "eventi": [
   {
    "id": "s1",
@@ -288,8 +288,8 @@
    "end": "2026-12-13",
    "place": "Biblioteche, musei e teatri di Bergamo",
    "desc": "Laboratori, spettacoli e cinema per bambini in attesa di Santa Lucia.",
-   "url": "https://www.bergamonews.it/2026/11/26/bergamo-aspetta-santa-lucia-dal-4-al-13-dicembre-una-citta-a-misura-di-bambino/940492/",
-   "stato": "controllare"
+   "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+   "stato": "controllato"
   },
   {
    "id": "t2",
@@ -511,8 +511,8 @@
    "start": "2026-10-01",
    "end": "2027-01-24",
    "place": "GAMeC, Spazio Zero, Bergamo",
-   "url": "https://www.bergamonews.it/2026/10/02/dove-finisce-il-dolore-comincia-la-speranza-selma-selman-alla-gamec-con-1000-tears/925840",
-   "stato": "controllare"
+   "url": "https://www.gamec.it/ti-bergamo-una-comunita/",
+   "stato": "controllato"
   },
   {
    "id": "c3",
@@ -944,8 +944,8 @@
    "start": "2026-12-08",
    "place": "Palazzo Moroni, Bergamo · ore 16:00",
    "desc": "Si replica il 12 dicembre. Da 6 a 10 anni.",
-   "url": "https://www.bergamonews.it/2026/11/26/bergamo-aspetta-santa-lucia-dal-4-al-13-dicembre-una-citta-a-misura-di-bambino/940492/",
-   "stato": "controllare"
+   "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+   "stato": "controllato"
   },
   {
    "id": "c46",
@@ -992,8 +992,8 @@
    "start": "2026-12-12",
    "place": "Accademia Carrara, Bergamo · ore 15:30",
    "desc": "Per bambini da 4 a 6 anni.",
-   "url": "https://www.bergamonews.it/2026/11/26/bergamo-aspetta-santa-lucia-dal-4-al-13-dicembre-una-citta-a-misura-di-bambino/940492/",
-   "stato": "controllare"
+   "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+   "stato": "controllato"
   },
   {
    "id": "c51",
@@ -1051,8 +1051,8 @@
    "start": "2026-12-12",
    "place": "gres art 671, Bergamo · ore 16:30",
    "desc": "Teatro di narrazione dai 3 anni.",
-   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/storie-con-i-fiocchi-alla-finestra-con-il-naso-allinsu-aspettando-la-neve-e_307211/",
-   "stato": "controllare"
+   "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+   "stato": "controllato"
   },
   {
    "id": "c57",
@@ -1071,8 +1071,8 @@
    "start": "2026-12-13",
    "place": "Museo di Scienze Naturali Caffi, Bergamo · ore 15:00",
    "desc": "Per bambini da 6 a 11 anni.",
-   "url": "https://www.bergamonews.it/2026/11/26/bergamo-aspetta-santa-lucia-dal-4-al-13-dicembre-una-citta-a-misura-di-bambino/940492/",
-   "stato": "controllare"
+   "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+   "stato": "controllato"
   },
   {
    "id": "c59",
@@ -1382,7 +1382,917 @@
    "desc": "Concerto piano e voce ore 18.",
    "url": "https://www.instagram.com/p/DgLRkKeAQFs/",
    "stato": "controllare"
+  },
+  {
+   "id": "c90",
+   "title": "Natale al Bernareggi",
+   "cat": "feste",
+   "start": "2026-11-29",
+   "end": "2027-01-10",
+   "place": "Museo Diocesano Bernareggi, Città Alta, Bergamo",
+   "desc": "Visite guidate, laboratori ed eventi; giorni diversi.",
+   "url": "https://fondazionebernareggi.it/evento/natale-al-bernareggi/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c91",
+   "title": "Una notte a Betlemme",
+   "cat": "mostre",
+   "start": "2026-11-27",
+   "end": "2027-02-07",
+   "place": "Museo Diocesano Bernareggi, Città Alta, Bergamo",
+   "desc": "Le Natività di Enea Salmeggia e Giovan Paolo Cavagna.",
+   "url": "https://fondazionebernareggi.it/evento/una-notte-a-betlemme/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c92",
+   "title": "Gianni Grimaldi. La religione nel crogiolo della scultura",
+   "cat": "mostre",
+   "start": "2026-09-29",
+   "end": "2027-01-10",
+   "place": "Museo Diocesano Bernareggi, Città Alta, Bergamo",
+   "url": "https://fondazionebernareggi.it/evento/gianni-grimaldi/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c93",
+   "title": "Paesaggi d’acqua e di luce",
+   "cat": "mostre",
+   "start": "2026-11-15",
+   "end": "2027-01-31",
+   "place": "Museo di Santa Croce, San Pellegrino Terme",
+   "desc": "L’Annunciazione di Francesco di Simone da Santa Croce.",
+   "url": "https://fondazionebernareggi.it/evento/paesaggi-dacqua-e-di-luce/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c94",
+   "title": "Enea Salmeggia. La naturalezza dei miracoli",
+   "cat": "mostre",
+   "start": "2026-10-11",
+   "end": "2026-12-13",
+   "place": "Chiesa di San Bartolomeo, Albino",
+   "url": "https://fondazionebernareggi.it/evento/enea-salmeggia/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c95",
+   "title": "Giuseppe Bartolini. Il tempo della pittura",
+   "cat": "mostre",
+   "start": "2026-11-21",
+   "end": "2027-01-23",
+   "place": "Galleria Ceribelli, via San Tomaso 86, Bergamo",
+   "desc": "Da martedì a sabato; domenica e lunedì su appuntamento.",
+   "url": "https://www.galleriaceribelli.com/it/mostra/giuseppe-bartolini/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c96",
+   "title": "BAF, Bergamo Arte Fiera",
+   "cat": "mostre",
+   "start": "2027-01-15",
+   "end": "2027-01-17",
+   "place": "Fiera di Bergamo, Bergamo",
+   "desc": "Arte moderna e contemporanea. Venerdì 14–19, sabato e domenica 10–19.",
+   "url": "https://www.bergamoartefiera.it/date-orari-costi/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c97",
+   "title": "IFA, Italian Fine Art",
+   "cat": "mostre",
+   "start": "2027-01-15",
+   "end": "2027-01-24",
+   "place": "Fiera di Bergamo, Bergamo",
+   "desc": "Fiera di antiquariato e arte.",
+   "url": "https://www.bergamofiera.it/calendario-2027/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c98",
+   "title": "Presepi d’autore nelle chiese",
+   "cat": "mostre",
+   "start": "2026-12-07",
+   "end": "2027-01-07",
+   "place": "Chiese di Treviglio",
+   "url": "https://www.bergamonews.it/2026/11/21/pista-di-pattinaggio-renne-luminose-e-mercatini-a-treviglio-e-gia-natale/938843",
+   "stato": "controllare"
+  },
+  {
+   "id": "c99",
+   "title": "Apertura al pubblico del Museo Archeologico e Storico",
+   "cat": "mostre",
+   "start": "2026-12-30",
+   "place": "MAST, Treviglio",
+   "url": "https://www.bergamonews.it/2026/11/21/pista-di-pattinaggio-renne-luminose-e-mercatini-a-treviglio-e-gia-natale/938843",
+   "stato": "controllare"
+  },
+  {
+   "id": "c100",
+   "title": "Incontro su «Rosencrantz e Guildenstern sono morti»",
+   "cat": "corsi",
+   "start": "2026-12-17",
+   "place": "Sala della Musica del Teatro Donizetti, Bergamo · ore 18:00",
+   "desc": "Modera Maria Grazia Panigada.",
+   "url": "https://www.teatrodonizetti.it/presentata-la-stagione-di-prosa-e-altri-percorsi-20262027/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c101",
+   "title": "Incontro su «Prima del temporale»",
+   "cat": "corsi",
+   "start": "2027-01-21",
+   "place": "Sala della Musica del Teatro Donizetti, Bergamo · ore 18:00",
+   "url": "https://www.teatrodonizetti.it/presentata-la-stagione-di-prosa-e-altri-percorsi-20262027/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c102",
+   "title": "Open Academy: Schermi multipli tra cinema e museo",
+   "cat": "corsi",
+   "start": "2026-12-02",
+   "place": "gres art 671, Bergamo",
+   "desc": "Con Michele Bertolini.",
+   "url": "https://gresart671.org/2026/12/02/open-academy-schermi-multipli-tra-cinema-e-museo-con-michele-bertolini/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c103",
+   "title": "Open Academy: Chi ha paura del museo?",
+   "cat": "corsi",
+   "start": "2026-12-09",
+   "place": "gres art 671, Bergamo",
+   "desc": "Con Giovanna Brambilla.",
+   "url": "https://gresart671.org/2026/12/09/open-academy-chi-ha-paura-del-museo-con-giovanna-brambilla/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c104",
+   "title": "Lezioni di cinema: Cinema e architettura",
+   "cat": "corsi",
+   "start": "2026-12-10",
+   "place": "gres art 671, Bergamo · ore 19:30",
+   "desc": "Con Longtake.",
+   "url": "https://gresart671.org/2026/12/10/lezioni-di-cinema-cinema-e-architettura-con-longtake/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c105",
+   "title": "Pratica di yoga del mercoledì",
+   "cat": "corsi",
+   "start": "2026-12-02",
+   "end": "2026-12-16",
+   "place": "gres art 671, Bergamo · ore 18:30",
+   "desc": "Mercoledì 2, 9 e 16 dicembre.",
+   "url": "https://gresart671.org/2026/10/14/pratica-di-yoga-tutti-i-mercoledi/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c106",
+   "title": "Gianni Riotta presenta «Generose anime di eroi»",
+   "cat": "corsi",
+   "start": "2027-01-15",
+   "place": "gres art 671, Bergamo · ore 18:30",
+   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/gianni-riotta_306192/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c107",
+   "title": "Public Program su Federico Zeri",
+   "cat": "corsi",
+   "start": "2026-12-10",
+   "end": "2027-02-04",
+   "place": "Accademia Carrara, Bergamo",
+   "desc": "Ciclo di incontri; controlla le singole date.",
+   "url": "https://lacarrara.it/evento/public-program-federico-zeri/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c108",
+   "title": "Visita guidata alla mostra su Federico Zeri (19 dicembre)",
+   "cat": "corsi",
+   "start": "2026-12-19",
+   "place": "Accademia Carrara, Bergamo · ore 11:00",
+   "desc": "Per adulti, su prenotazione.",
+   "url": "https://lacarrara.it/evento/federico-zeri-un-diario-personale-2/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c109",
+   "title": "Visita guidata alla mostra su Federico Zeri (3 gennaio)",
+   "cat": "corsi",
+   "start": "2027-01-03",
+   "place": "Accademia Carrara, Bergamo",
+   "url": "https://lacarrara.it/evento/federico-zeri-un-diario-personale/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c110",
+   "title": "Circoluna",
+   "cat": "ragazzi",
+   "start": "2026-12-05",
+   "place": "Teatro di Loreto, Bergamo · ore 10:30 e 16:30",
+   "desc": "Pandemonium Teatro, da 1 a 5 anni.",
+   "url": "https://www.pandemoniumteatro.org/circoluna_5-dicembre/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c111",
+   "title": "ABC D’Emozioni",
+   "cat": "ragazzi",
+   "start": "2027-01-16",
+   "place": "Teatro di Loreto, Bergamo · ore 10:30 e 16:30",
+   "desc": "Pandemonium Teatro, da 1 a 5 anni.",
+   "url": "https://www.pandemoniumteatro.org/abc-demozioni_16-gennaio/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c112",
+   "title": "A casa di una stella",
+   "cat": "ragazzi",
+   "start": "2026-12-20",
+   "place": "Teatro San Giorgio, Bergamo",
+   "desc": "Rassegna Giocarteatro di Teatro Prova.",
+   "url": "https://www.bergamonews.it/2026/10/21/teatro-prova-al-via-la-nuova-stagione-di-giocarteatro-sedici-spettacoli-con-un-debutto/930870",
+   "stato": "controllare"
+  },
+  {
+   "id": "c113",
+   "title": "Boboboo",
+   "cat": "ragazzi",
+   "start": "2027-01-17",
+   "place": "Teatro San Giorgio, Bergamo",
+   "desc": "Rassegna Giocarteatro di Teatro Prova.",
+   "url": "https://www.bergamonews.it/2026/10/21/teatro-prova-al-via-la-nuova-stagione-di-giocarteatro-sedici-spettacoli-con-un-debutto/930870",
+   "stato": "controllare"
+  },
+  {
+   "id": "c114",
+   "title": "Profumo di cannella",
+   "cat": "ragazzi",
+   "start": "2027-01-24",
+   "place": "Teatro San Giorgio, Bergamo",
+   "desc": "Rassegna Giocarteatro di Teatro Prova.",
+   "url": "https://www.bergamonews.it/2026/10/21/teatro-prova-al-via-la-nuova-stagione-di-giocarteatro-sedici-spettacoli-con-un-debutto/930870",
+   "stato": "controllare"
+  },
+  {
+   "id": "c115",
+   "title": "La conta di Natale",
+   "cat": "ragazzi",
+   "start": "2026-12-27",
+   "place": "Teatro Nuovo, Treviglio · ore 16:00",
+   "desc": "Narrazione e pupazzi per famiglie.",
+   "url": "https://teatronuovotreviglio.it/stagione-2026-27/la-conta-di-natale/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c116",
+   "title": "Dire fare baciare lettera testamento",
+   "cat": "ragazzi",
+   "start": "2027-01-17",
+   "place": "Teatro Nuovo, Treviglio · ore 16:00",
+   "desc": "Per famiglie, dai 5 anni.",
+   "url": "https://teatronuovotreviglio.it/stagione-2026-27/dire-fare-baciare-lettera-testamento/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c117",
+   "title": "S.O.S. Museo",
+   "cat": "ragazzi",
+   "start": "2026-12-08",
+   "place": "Accademia Carrara, Bergamo · ore 10:30",
+   "desc": "Da 4 a 7 anni; prenotazione riservata agli abbonati.",
+   "url": "https://lacarrara.it/evento/s-o-s-museo-spazio-kids/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c118",
+   "title": "Detective dell’arte: laboratorio (27 dicembre)",
+   "cat": "ragazzi",
+   "start": "2026-12-27",
+   "place": "Accademia Carrara, Bergamo · ore 15:30",
+   "desc": "Da 6 a 10 anni, su prenotazione.",
+   "url": "https://lacarrara.it/evento/detective-dellarte/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c119",
+   "title": "Detective dell’arte: laboratorio (6 gennaio)",
+   "cat": "ragazzi",
+   "start": "2027-01-06",
+   "place": "Accademia Carrara, Bergamo",
+   "url": "https://lacarrara.it/evento/detective-dellarte-2/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c120",
+   "title": "BiSbù: laboratori di Santa Lucia in biblioteca",
+   "cat": "ragazzi",
+   "start": "2026-12-04",
+   "end": "2026-12-12",
+   "place": "Biblioteche civiche di Bergamo",
+   "desc": "Da 4 a 8 anni; 4, 5, 6 e 9–12 dicembre, sedi diverse. Prenotazione consigliata.",
+   "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+   "stato": "controllato"
+  },
+  {
+   "id": "c121",
+   "title": "I racconti del Luna Park delle Meraviglie",
+   "cat": "ragazzi",
+   "start": "2026-12-04",
+   "place": "Orto Botanico Lorenzo Rota, Bergamo · ore 17:00",
+   "desc": "Da 3 a 8 anni.",
+   "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+   "stato": "controllato"
+  },
+  {
+   "id": "c122",
+   "title": "...E vissero felici e contenti",
+   "cat": "ragazzi",
+   "start": "2026-12-05",
+   "place": "gres art 671, Bergamo · ore 16:30",
+   "desc": "Burattini, dai 3 anni.",
+   "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+   "stato": "controllato"
+  },
+  {
+   "id": "c123",
+   "title": "Arte per le feste!",
+   "cat": "ragazzi",
+   "start": "2026-12-06",
+   "place": "Museo Diocesano Bernareggi, Bergamo · ore 15:30",
+   "desc": "Visita e laboratorio, da 5 a 10 anni.",
+   "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+   "stato": "controllato"
+  },
+  {
+   "id": "c124",
+   "title": "Visioni fenomenali. Christmas edition",
+   "cat": "ragazzi",
+   "start": "2026-12-06",
+   "place": "Museo delle storie, Convento di San Francesco, Bergamo · ore 16:00",
+   "desc": "Da 6 a 11 anni.",
+   "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+   "stato": "controllato"
+  },
+  {
+   "id": "c125",
+   "title": "Ludocucina di Santa Lucia",
+   "cat": "ragazzi",
+   "start": "2026-12-09",
+   "place": "Ludoteca Locatelli, Bergamo · ore 16:30",
+   "desc": "Da 3 a 11 anni.",
+   "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+   "stato": "controllato"
+  },
+  {
+   "id": "c126",
+   "title": "Un museo pieno di magia",
+   "cat": "ragazzi",
+   "start": "2026-12-10",
+   "place": "GAMeC, Bergamo · ore 16:30",
+   "desc": "Da 4 a 8 anni.",
+   "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+   "stato": "controllato"
+  },
+  {
+   "id": "c127",
+   "title": "Il taxi di Santa Lucia",
+   "cat": "ragazzi",
+   "start": "2026-12-10",
+   "place": "Ludoteca GiocaGulp, Bergamo · ore 17:00",
+   "desc": "Robotica, da 3 a 11 anni.",
+   "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+   "stato": "controllato"
+  },
+  {
+   "id": "c128",
+   "title": "Aspettando Santa Lucia a Celadina",
+   "cat": "ragazzi",
+   "start": "2026-12-10",
+   "end": "2026-12-12",
+   "place": "CTE Celadina, Bergamo",
+   "desc": "Letterine a Santa Lucia.",
+   "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+   "stato": "controllato"
+  },
+  {
+   "id": "c129",
+   "title": "La luce nel movimento. Speciale Santa Lucia",
+   "cat": "ragazzi",
+   "start": "2026-12-11",
+   "end": "2026-12-13",
+   "place": "ABQ Abitare Quarenghi, Bergamo",
+   "desc": "11 dicembre ore 17:00 (4–6 anni), 13 dicembre ore 16:00 (6–10 anni).",
+   "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+   "stato": "controllato"
+  },
+  {
+   "id": "c130",
+   "title": "Pesciolino & Superverme",
+   "cat": "ragazzi",
+   "start": "2026-12-12",
+   "place": "CULT!, Palazzo della Libertà, Bergamo · ore 15:30",
+   "desc": "Cinema, dai 3 anni.",
+   "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+   "stato": "controllato"
+  },
+  {
+   "id": "c131",
+   "title": "Una lanterna per Santa Lucia",
+   "cat": "ragazzi",
+   "start": "2026-12-12",
+   "place": "Civico Museo Archeologico, Bergamo · ore 16:00",
+   "desc": "Da 5 a 10 anni.",
+   "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+   "stato": "controllato"
+  },
+  {
+   "id": "c132",
+   "title": "Tra le storie di Santa Lucia",
+   "cat": "ragazzi",
+   "start": "2026-12-13",
+   "place": "Spazio Caverna, via Tagliamento, Bergamo · ore 16:30",
+   "desc": "Teatro Caverna, dai 3 anni.",
+   "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+   "stato": "controllato"
+  },
+  {
+   "id": "c133",
+   "title": "Le avventure di Pinocchio di Comencini",
+   "cat": "ragazzi",
+   "start": "2026-12-13",
+   "place": "CULT!, Palazzo della Libertà, Bergamo · ore 18:00",
+   "desc": "Proiezione con ospite.",
+   "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+   "stato": "controllato"
+  },
+  {
+   "id": "c134",
+   "title": "Una notte in biblioteca. Aspettando Santa Lucia",
+   "cat": "ragazzi",
+   "start": "2026-12-05",
+   "place": "Biblioteca comunale, Gorlago",
+   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/bambini/gorlago/una-notte-in-biblioteca-aspettando-santa-lucia_307881/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c135",
+   "title": "Festa di Santa Lucia a Treviglio",
+   "cat": "ragazzi",
+   "start": "2026-12-12",
+   "place": "Piazza Garibaldi, Treviglio",
+   "url": "https://www.bergamonews.it/2026/11/21/pista-di-pattinaggio-renne-luminose-e-mercatini-a-treviglio-e-gia-natale/938843",
+   "stato": "controllare"
+  },
+  {
+   "id": "c136",
+   "title": "Pinocchio di qua e di là",
+   "cat": "ragazzi",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "place": "gres art 671, Bergamo · ore 16:30",
+   "desc": "Teatro di figura.",
+   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/pinocchio-di-qua-e-di-la_307213/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c137",
+   "title": "GiochinFiera",
+   "cat": "ragazzi",
+   "start": "2026-12-27",
+   "end": "2027-01-05",
+   "place": "Fiera di Bergamo, Bergamo",
+   "desc": "I calendari della fiera indicano date diverse: verifica i giorni di apertura.",
+   "url": "https://www.bergamofiera.it/calendario-2027/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c138",
+   "title": "Il mio letto è una nave",
+   "cat": "spettacoli",
+   "start": "2026-12-05",
+   "end": "2026-12-08",
+   "place": "Monastero del Carmine, Bergamo",
+   "desc": "TTB, dai 6 anni: 5 e 7 dicembre ore 20:30, 8 dicembre ore 11:00.",
+   "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+   "stato": "controllato"
+  },
+  {
+   "id": "c139",
+   "title": "Racconto di Natale",
+   "cat": "spettacoli",
+   "start": "2026-12-12",
+   "place": "Teatro degli Storti, Alzano Lombardo · ore 21:00",
+   "desc": "Pandemonium Teatro.",
+   "url": "https://pandemoniumteatro.org/young-adult",
+   "stato": "controllato"
+  },
+  {
+   "id": "c140",
+   "title": "Gli innamorati di Goldoni",
+   "cat": "spettacoli",
+   "start": "2027-01-14",
+   "place": "Teatro Nuovo, Treviglio · ore 21:00",
+   "desc": "Regia di Roberto Valerio.",
+   "url": "https://teatronuovotreviglio.it/stagione-2026-27/gli-innamorati/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c141",
+   "title": "Rom e Sinti: l’olocausto dimenticato",
+   "cat": "spettacoli",
+   "start": "2027-01-26",
+   "place": "Teatro Nuovo, Treviglio · ore 21:00",
+   "desc": "Con Pino Petruzzelli.",
+   "url": "https://teatronuovotreviglio.it/stagione-2026-27/rom-e-sinti/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c142",
+   "title": "Un ballo in maschera di Verdi",
+   "cat": "spettacoli",
+   "start": "2027-01-29",
+   "end": "2027-01-31",
+   "place": "Teatro Donizetti, Bergamo",
+   "desc": "Opera; recite il 29 e il 31 gennaio.",
+   "url": "https://www.teatrodonizetti.it/evento/un-ballo-in-maschera/2027-01-29/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c143",
+   "title": "Candlelight: Queen vs. ABBA",
+   "cat": "spettacoli",
+   "start": "2026-12-27",
+   "place": "Daste, Bergamo · ore 19:00",
+   "url": "https://concerts50.com/it/show/candlelight-queen-vs-abba-in-bergamo-tickets-dec-27-2026",
+   "stato": "controllare"
+  },
+  {
+   "id": "c144",
+   "title": "Candlelight: tributo a Michael Jackson (27 dicembre)",
+   "cat": "spettacoli",
+   "start": "2026-12-27",
+   "place": "Daste, Bergamo · ore 21:00",
+   "url": "https://concerts50.com/it/show/candlelight-tributo-a-michael-jackson-in-bergamo-tickets-dec-27-2026",
+   "stato": "controllare"
+  },
+  {
+   "id": "c145",
+   "title": "The Jazz Room: omaggio a Frank Sinatra e Louis Armstrong",
+   "cat": "spettacoli",
+   "start": "2027-01-15",
+   "place": "Daste, Bergamo · ore 18:30",
+   "url": "https://concerts50.com/it/show/the-jazz-room-omaggio-a-frank-sinatra-louis-armstrong-in-bergamo-tickets-jan-15-2027",
+   "stato": "controllare"
+  },
+  {
+   "id": "c146",
+   "title": "Candlelight: il meglio di Ludovico Einaudi",
+   "cat": "spettacoli",
+   "start": "2027-01-16",
+   "place": "Daste, Bergamo · ore 18:30",
+   "url": "https://concerts50.com/it/show/candlelight-il-meglio-di-ludovico-einaudi-in-bergamo-tickets-jan-16-2027",
+   "stato": "controllare"
+  },
+  {
+   "id": "c147",
+   "title": "Candlelight: tributo a Vasco Rossi",
+   "cat": "spettacoli",
+   "start": "2027-01-16",
+   "place": "Daste, Bergamo · ore 20:30",
+   "url": "https://concerts50.com/it/show/candlelight-tributo-a-vasco-rossi-in-bergamo-tickets-jan-16-2027",
+   "stato": "controllare"
+  },
+  {
+   "id": "c148",
+   "title": "Candlelight: 883",
+   "cat": "spettacoli",
+   "start": "2027-01-23",
+   "place": "Daste, Bergamo · ore 18:30",
+   "url": "https://concerts50.com/it/show/candlelight-883-in-bergamo-tickets-jan-23-2027",
+   "stato": "controllare"
+  },
+  {
+   "id": "c149",
+   "title": "Candlelight: tributo a Michael Jackson (23 gennaio)",
+   "cat": "spettacoli",
+   "start": "2027-01-23",
+   "place": "Daste, Bergamo · ore 20:30",
+   "url": "https://concerts50.com/it/show/candlelight-tributo-a-michael-jackson-in-bergamo-tickets-jan-23-2027",
+   "stato": "controllare"
+  },
+  {
+   "id": "c150",
+   "title": "Candlelight: Le quattro stagioni di Vivaldi",
+   "cat": "spettacoli",
+   "start": "2026-12-19",
+   "place": "Centro Congressi Giovanni XXIII, Bergamo · ore 17:45",
+   "url": "https://concerts50.com/it/show/candlelight-le-quattro-stagioni-di-vivaldi-in-bergamo-tickets-dec-19-2026",
+   "stato": "controllare"
+  },
+  {
+   "id": "c151",
+   "title": "Candlelight: Coldplay e Imagine Dragons",
+   "cat": "spettacoli",
+   "start": "2027-01-08",
+   "place": "Centro Congressi Giovanni XXIII, Bergamo · ore 19:30",
+   "url": "https://concerts50.com/it/show/candlelight-coldplay-imagine-dragons-in-bergamo-tickets-jan-08-2027",
+   "stato": "controllare"
+  },
+  {
+   "id": "c152",
+   "title": "Candlelight: Morricone e altre colonne sonore",
+   "cat": "spettacoli",
+   "start": "2027-01-08",
+   "place": "Centro Congressi Giovanni XXIII, Bergamo · ore 21:30",
+   "url": "https://concerts50.com/it/show/candlelight-ennio-morricone-e-altre-colonne-sonore-in-bergamo-tickets-jan-08-2027",
+   "stato": "controllare"
+  },
+  {
+   "id": "c153",
+   "title": "Rock in Coro",
+   "cat": "spettacoli",
+   "start": "2026-12-14",
+   "place": "Teatro Greppi, Bergamo · ore 19:00",
+   "url": "https://concerts50.com/it/show/rock-in-coro-in-bergamo-tickets-dec-14-2026",
+   "stato": "controllare"
+  },
+  {
+   "id": "c154",
+   "title": "Trì neùcc in vacansa",
+   "cat": "spettacoli",
+   "start": "2026-12-05",
+   "place": "Teatro Parrocchiale di Rosciate, Scanzorosciate · ore 20:45",
+   "desc": "Commedia teatrale.",
+   "url": "https://www.ecodibergamo.it/eventi/data/2026/12/05/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c155",
+   "title": "Tributo agli U2",
+   "cat": "spettacoli",
+   "start": "2026-12-03",
+   "place": "Cineteatro Gavazzeni, Seriate · ore 21:00",
+   "url": "https://www.bergamonews.it/eventi-futuri/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c156",
+   "title": "Rosalba Piccinni & Ellade Bandini Quartetto",
+   "cat": "spettacoli",
+   "start": "2026-12-04",
+   "place": "Cineteatro Sorriso, Gorle · ore 20:45",
+   "desc": "Ingresso libero fino a esaurimento posti.",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/concerti-bergamo/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c157",
+   "title": "Una notte da Faber, tributo a De André",
+   "cat": "spettacoli",
+   "start": "2026-12-04",
+   "place": "Cineteatro di Colognola, Bergamo · ore 21:00",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/concerti-bergamo/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c158",
+   "title": "Concerto gospel del coro VoiSing",
+   "cat": "spettacoli",
+   "start": "2026-12-05",
+   "place": "Cineteatro San Fedele, Calusco d’Adda · ore 21:00",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/concerti-bergamo/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c159",
+   "title": "Concerto gospel The Golden Guys",
+   "cat": "spettacoli",
+   "start": "2026-12-06",
+   "place": "Palazzetto dello Sport, Bonate Sotto · ore 21:00",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/concerti-bergamo/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c160",
+   "title": "Grande Concerto di Natale del Corpo Musicale di Treviglio",
+   "cat": "spettacoli",
+   "start": "2026-12-08",
+   "place": "PalaFacchetti, Treviglio",
+   "url": "https://www.bergamonews.it/2026/11/21/pista-di-pattinaggio-renne-luminose-e-mercatini-a-treviglio-e-gia-natale/938843",
+   "stato": "controllare"
+  },
+  {
+   "id": "c161",
+   "title": "Gli Arpioni in concerto",
+   "cat": "spettacoli",
+   "start": "2026-12-11",
+   "place": "Teatro Filodrammatici, Treviglio · ore 21:00",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/concerti-bergamo/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c162",
+   "title": "Gospel Time Choir, concerto solidale",
+   "cat": "spettacoli",
+   "start": "2026-12-12",
+   "place": "Cinema Teatro Nuovo, Trescore Balneario · ore 20:30",
+   "desc": "Su prenotazione.",
+   "url": "https://www.eventi.bergamo.it/gospel-time-choir-in-concerto-cinema-teatro-nuovo-trescore-balneario/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c163",
+   "title": "Classic & New Pop Orchestra, tributo ai Pooh",
+   "cat": "spettacoli",
+   "start": "2026-12-12",
+   "place": "Cinema Teatro L’Incontro, Comun Nuovo · ore 21:00",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/concerti-bergamo/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c164",
+   "title": "Red Christmas",
+   "cat": "spettacoli",
+   "start": "2026-12-20",
+   "place": "Teatro Nuovo, Treviglio",
+   "desc": "Spettacolo musicale.",
+   "url": "https://www.bergamonews.it/2026/11/21/pista-di-pattinaggio-renne-luminose-e-mercatini-a-treviglio-e-gia-natale/938843",
+   "stato": "controllare"
+  },
+  {
+   "id": "c165",
+   "title": "The Messiah in concerto",
+   "cat": "spettacoli",
+   "start": "2026-12-21",
+   "place": "Chiesa dei Santi Bartolomeo e Stefano, Bergamo · ore 20:00",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/concerti-bergamo/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c166",
+   "title": "Raffaella Carrà Show, tributo",
+   "cat": "spettacoli",
+   "start": "2026-12-27",
+   "place": "Cineteatro di Colognola, Bergamo · ore 16:30 e 19:00",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/concerti-bergamo/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c167",
+   "title": "Circ Xmas, spettacolo di circo",
+   "cat": "spettacoli",
+   "start": "2026-12-27",
+   "place": "Palazzetto dello Sport, Villongo · ore 20:30",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/concerti-bergamo/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c168",
+   "title": "Anime Salve, tributo a De André",
+   "cat": "spettacoli",
+   "start": "2027-01-10",
+   "place": "Cineteatro di Colognola, Bergamo · ore 17:00",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/concerti-bergamo/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c169",
+   "title": "Tango argentino con El Último Tren",
+   "cat": "serate",
+   "start": "2026-12-02",
+   "place": "NXT, Piazzale degli Alpini, Bergamo · ore 20:00",
+   "url": "https://www.eventi.bergamo.it/calendario/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c170",
+   "title": "Baraman, tributo ai Gem Boy",
+   "cat": "serate",
+   "start": "2026-12-03",
+   "place": "Revel, Treviglio · ore 20:30",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/concerti-bergamo/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c171",
+   "title": "Bepi & The Prismas al Druso",
+   "cat": "serate",
+   "start": "2027-01-09",
+   "place": "Druso, Ranica · ore 21:30",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/concerti-bergamo/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c172",
+   "title": "Accensione dell’albero e del presepe a Treviglio",
+   "cat": "feste",
+   "start": "2026-12-05",
+   "place": "Piazza Garibaldi, Treviglio",
+   "url": "https://www.bergamonews.it/2026/11/21/pista-di-pattinaggio-renne-luminose-e-mercatini-a-treviglio-e-gia-natale/938843",
+   "stato": "controllare"
+  },
+  {
+   "id": "c173",
+   "title": "Onore in luce",
+   "cat": "feste",
+   "start": "2026-12-05",
+   "place": "Piazza Pozzo, Onore · ore 15:00",
+   "desc": "Festa delle luci della Pro Loco.",
+   "url": "https://www.ecodibergamo.it/eventi/data/2026/12/05/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c174",
+   "title": "Accendiamo il Natale a Cazzano Sant’Andrea",
+   "cat": "feste",
+   "start": "2026-12-05",
+   "place": "Family Park Cà Manì, Cazzano Sant’Andrea · ore 20:30",
+   "desc": "Accensione di luci e albero.",
+   "url": "https://www.ecodibergamo.it/eventi/data/2026/12/05/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c175",
+   "title": "Fiera di Santa Barbara",
+   "cat": "feste",
+   "start": "2026-12-06",
+   "place": "Bondo Petello, Albino · 08:00–18:00",
+   "url": "https://www.eventi.bergamo.it/calendario/elenco/pagina/2/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c176",
+   "title": "Festival Merry Christmas a Valbondione",
+   "cat": "feste",
+   "start": "2026-12-07",
+   "place": "Piazza Libertà, Valbondione · ore 16:00",
+   "url": "https://www.eventi.bergamo.it/calendario/elenco/pagina/2/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c177",
+   "title": "Fuochi d’artificio «Accendiamo il Natale»",
+   "cat": "feste",
+   "start": "2026-12-07",
+   "place": "Brembate di Sopra · ore 19:30",
+   "url": "https://www.eventi.bergamo.it/calendario/elenco/pagina/2/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c178",
+   "title": "Mercatino di Natale di Selvino",
+   "cat": "feste",
+   "start": "2026-11-28",
+   "end": "2027-01-06",
+   "place": "Centro di Selvino",
+   "desc": "Solo in alcuni giorni: controlla il calendario.",
+   "url": "https://www.eventi.bergamo.it/calendario/elenco/pagina/2/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c179",
+   "title": "Treviglio On Ice",
+   "cat": "feste",
+   "start": "2026-11-21",
+   "end": "2027-01-06",
+   "place": "Piazza Setti, Treviglio",
+   "desc": "Pista di pattinaggio; un’altra fonte indica la chiusura il 10 gennaio.",
+   "url": "https://www.bergamonews.it/2026/11/21/pista-di-pattinaggio-renne-luminose-e-mercatini-a-treviglio-e-gia-natale/938843",
+   "stato": "controllare"
+  },
+  {
+   "id": "c180",
+   "title": "Pista di pattinaggio di Stezzano",
+   "cat": "feste",
+   "start": "2026-11-21",
+   "end": "2027-01-17",
+   "place": "Cortile comunale, piazza Libertà, Stezzano",
+   "url": "https://www.eventi.bergamo.it/calendario/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c181",
+   "title": "Capodanno a TreviglioFiera",
+   "cat": "feste",
+   "start": "2026-12-31",
+   "place": "TreviglioFiera, Treviglio",
+   "desc": "Cenone e musica dal vivo.",
+   "url": "https://www.bergamonews.it/2026/11/21/pista-di-pattinaggio-renne-luminose-e-mercatini-a-treviglio-e-gia-natale/938843",
+   "stato": "controllare"
+  },
+  {
+   "id": "c182",
+   "title": "Befana in piazza e concerto di inizio anno",
+   "cat": "feste",
+   "start": "2027-01-06",
+   "place": "Piazza Cameroni, Treviglio",
+   "url": "https://www.bergamonews.it/2026/11/21/pista-di-pattinaggio-renne-luminose-e-mercatini-a-treviglio-e-gia-natale/938843",
+   "stato": "controllare"
   }
  ],
- "evidenza": "m2"
+ "evidenza": "m3"
 }
