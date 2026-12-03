@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30",
+ "aggiornato": "2026-12-03",
  "eventi": [
   {
    "id": "s1",
@@ -2291,6 +2291,466 @@
    "start": "2027-01-06",
    "place": "Piazza Cameroni, Treviglio",
    "url": "https://www.bergamonews.it/2026/11/21/pista-di-pattinaggio-renne-luminose-e-mercatini-a-treviglio-e-gia-natale/938843",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-casacostez-1203",
+   "title": "Casa Costez: canta con Blond DJ",
+   "cat": "serate",
+   "start": "2026-12-03",
+   "place": "Casa Costez, Bergamo",
+   "desc": "Si canta con Blond DJ.",
+   "url": "https://www.instagram.com/p/DgdCrdtF5hM/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-casacostez-1204",
+   "title": "Casa Costez: live dinner show",
+   "cat": "serate",
+   "start": "2026-12-04",
+   "place": "Casa Costez, Bergamo",
+   "desc": "Live dinner show, a seguire club con dj set.",
+   "url": "https://www.instagram.com/p/DgdCrdtF5hM/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-casacostez-1205",
+   "title": "Casa Costez: live dinner show",
+   "cat": "serate",
+   "start": "2026-12-05",
+   "place": "Casa Costez, Bergamo",
+   "desc": "Live dinner show, dalla cena al club.",
+   "url": "https://www.instagram.com/p/DgdCrdtF5hM/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-inkclub-1203",
+   "title": "Corpi in guerra + Samu & The Savoyards",
+   "cat": "serate",
+   "start": "2026-12-03",
+   "place": "Ink Club, Bergamo",
+   "desc": "Talk 21 su antispecismo con LAV Bergamo, live acustico 22:30. Soci Arci.",
+   "url": "https://www.instagram.com/p/DgXCMLYiIok/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-inkclub-1204",
+   "title": "Ting a Link w/ I-Trees & Titan Boa",
+   "cat": "serate",
+   "start": "2026-12-04",
+   "place": "Ink Club, Bergamo",
+   "desc": "Dalle 22 al Pub, reggae e dancehall dj set. Ingresso gratuito, soci Arci.",
+   "url": "https://www.instagram.com/p/DgU4yOPDfOP/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-inkclub-1205",
+   "title": "Funkorobic: Nola + Blez",
+   "cat": "serate",
+   "start": "2026-12-05",
+   "place": "Ink Club, Bergamo",
+   "desc": "Dalle 21, live jazz rap e dj set hip hop. Contributo alla porta, soci Arci.",
+   "url": "https://www.instagram.com/p/DgQaXgyRxXQ/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-inkclub-1207",
+   "title": "All You Can Beat w/ Pasta Rhymes",
+   "cat": "serate",
+   "start": "2026-12-07",
+   "place": "Ink Club, Bergamo",
+   "desc": "Dalle 21, live rap e dj set con Tusco, Nyvek, Inter Nos. Soci Arci.",
+   "url": "https://www.instagram.com/p/DgXCMLYiIok/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-inkclub-1210",
+   "title": "Space Jam",
+   "cat": "serate",
+   "start": "2026-12-10",
+   "place": "Ink Club, Bergamo",
+   "desc": "Jam session dalle 21. Soci Arci.",
+   "url": "https://www.instagram.com/p/DgXCMLYiIok/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-inkclub-1211",
+   "title": "Dungeon x Veno",
+   "cat": "serate",
+   "start": "2026-12-11",
+   "place": "Ink Club, Bergamo",
+   "desc": "Dalle 22, clubbing con Douglas Busta, troyamaki, Luchino Luce. Free entry, soci Arci.",
+   "url": "https://www.instagram.com/p/DgXCMLYiIok/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-inkclub-1212",
+   "title": "Bucolic Party",
+   "cat": "serate",
+   "start": "2026-12-12",
+   "place": "Ink Club, Bergamo",
+   "desc": "Dalle 21:30, live Natura del Quazzo, opening Crofor, poi dj set. Contributo alla porta.",
+   "url": "https://www.instagram.com/p/DgXCMLYiIok/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-inkclub-1217",
+   "title": "Sofa Session: Dj Edo & Friends",
+   "cat": "serate",
+   "start": "2026-12-17",
+   "place": "Ink Club, Bergamo",
+   "desc": "Dalle 22 all’Ink Pub, soft clubbing. Soci Arci.",
+   "url": "https://www.instagram.com/p/DgXCMLYiIok/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-inkclub-1218",
+   "title": "Ballate Orobiche",
+   "cat": "serate",
+   "start": "2026-12-18",
+   "place": "Ink Club, Bergamo",
+   "desc": "Dalle 21, live folk/country: Gotto Esplosivo, Jack Out, Rivalas. Soci Arci.",
+   "url": "https://www.instagram.com/p/DgXCMLYiIok/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-inkclub-1219",
+   "title": "Spaca zo tot x Pavia Hardcore",
+   "cat": "serate",
+   "start": "2026-12-19",
+   "place": "Ink Club, Bergamo",
+   "desc": "Dalle 20:30, live metal e hardcore con Soulprison (DE) e altri. Soci Arci.",
+   "url": "https://www.instagram.com/p/DgXCMLYiIok/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-inkclub-1226",
+   "title": "Colpi di Soul & Discopasta",
+   "cat": "serate",
+   "start": "2026-12-26",
+   "place": "Ink Club, Bergamo",
+   "desc": "Dalle 22, live R&B e dj set disco funky. Soci Arci.",
+   "url": "https://www.instagram.com/p/DgXCMLYiIok/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-inkclub-1227",
+   "title": "Overdrive: The Apes + Sisma release party",
+   "cat": "serate",
+   "start": "2026-12-27",
+   "place": "Ink Club, Bergamo",
+   "desc": "Dalle 21, live rock; opening Rust + Insert Pieces. Soci Arci.",
+   "url": "https://www.instagram.com/p/DgXCMLYiIok/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-inkclub-1229",
+   "title": "Whitegirlmusic: karaoke edition",
+   "cat": "serate",
+   "start": "2026-12-29",
+   "place": "Ink Club, Bergamo",
+   "desc": "Karaoke dalle 21 all’Ink Pub. Soci Arci.",
+   "url": "https://www.instagram.com/p/DgXCMLYiIok/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-vibe-1204",
+   "title": "El Barrio",
+   "cat": "serate",
+   "start": "2026-12-04",
+   "place": "Vibe Club, Treviolo",
+   "desc": "Vibe December Edition.",
+   "url": "https://www.instagram.com/p/DgVUTK1CAwZ/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-vibe-1205",
+   "title": "Eternity x Desir + Sommet",
+   "cat": "serate",
+   "start": "2026-12-05",
+   "place": "Vibe Club, Treviolo",
+   "desc": "Main room Eternity x Desir, Sala Theater Sommet.",
+   "url": "https://www.instagram.com/p/DgVUTK1CAwZ/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-vibe-1206",
+   "title": "Alive",
+   "cat": "serate",
+   "start": "2026-12-06",
+   "place": "Vibe Club, Treviolo",
+   "desc": "Vibe December Edition.",
+   "url": "https://www.instagram.com/p/DgVUTK1CAwZ/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-vibe-1207",
+   "title": "Drink or Die x Flag",
+   "cat": "serate",
+   "start": "2026-12-07",
+   "place": "Vibe Club, Treviolo",
+   "desc": "Vibe December Edition, vigilia di festa.",
+   "url": "https://www.instagram.com/p/DgVUTK1CAwZ/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-capogiro-1204",
+   "title": "Jolie",
+   "cat": "serate",
+   "start": "2026-12-04",
+   "place": "CaPoGiRo, Curno",
+   "desc": "Sound by Gio Bona & Kino, club voice Tony D. Tavoli al 375 6399960.",
+   "url": "https://www.instagram.com/p/DgVQySsEW_V/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-capogiro-1205",
+   "title": "Please",
+   "cat": "serate",
+   "start": "2026-12-05",
+   "place": "CaPoGiRo, Curno",
+   "desc": "Sound by Gio Bona & Cucky, club voice Steven Pedrini.",
+   "url": "https://www.instagram.com/p/DgVQySsEW_V/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-capogiro-1207",
+   "title": "Spicy",
+   "cat": "serate",
+   "start": "2026-12-07",
+   "place": "CaPoGiRo, Curno",
+   "desc": "Sound by Sasha & Gio Bona, club voice Franceska.",
+   "url": "https://www.instagram.com/p/DgVQySsEW_V/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-hotelcostez-1204",
+   "title": "Festina Festosa",
+   "cat": "serate",
+   "start": "2026-12-04",
+   "place": "Hotel Costez",
+   "desc": "Festa di Natale. Comune e orario non indicati nel post.",
+   "url": "https://www.instagram.com/p/DgX5EgHiJzR/",
+   "stato": "da-confermare"
+  },
+  {
+   "id": "nl-hotelcostez-1205",
+   "title": "Cheetah",
+   "cat": "serate",
+   "start": "2026-12-05",
+   "place": "Hotel Costez",
+   "desc": "Good girls love bad beats. Comune e orario non indicati nel post.",
+   "url": "https://www.instagram.com/p/DgX5EgHiJzR/",
+   "stato": "da-confermare"
+  },
+  {
+   "id": "nl-hotelcostez-1207",
+   "title": "Naïf: Sound Sistem",
+   "cat": "serate",
+   "start": "2026-12-07",
+   "place": "Hotel Costez",
+   "desc": "Ore 23, con Luma e Luca Lazza. Comune non indicato nel post.",
+   "url": "https://www.instagram.com/p/DgX5EgHiJzR/",
+   "stato": "da-confermare"
+  },
+  {
+   "id": "nl-nikita-1204",
+   "title": "Icks + Ventitré: Guitarra Abierta",
+   "cat": "serate",
+   "start": "2026-12-04",
+   "place": "Nikita, Grumello del Monte",
+   "desc": "Hip hop, R&B, afro; live latino Guitarra Abierta. Gratis 22:30–24.",
+   "url": "https://www.instagram.com/p/DgZoo-0BEro/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-nikita-1205",
+   "title": "Enter the Void: The Block",
+   "cat": "serate",
+   "start": "2026-12-05",
+   "place": "Nikita, Grumello del Monte",
+   "desc": "Con Magazine Night, music from 2016. 00–04, donna 15 €, uomo 20 € con drink.",
+   "url": "https://www.instagram.com/p/DgXFhUrBHpJ/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-druso-1204",
+   "title": "Lamante in concerto",
+   "cat": "serate",
+   "start": "2026-12-04",
+   "place": "Druso, Ranica",
+   "desc": "Porte 21, live 22. Openact Almazzonia. Prevendita su Mailticket.",
+   "url": "https://www.instagram.com/p/DgauB09Aoab/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-druso-1205",
+   "title": "K-Pop Night",
+   "cat": "serate",
+   "start": "2026-12-05",
+   "place": "Druso, Ranica",
+   "desc": "Dalle 22:30 con special guest DJ Shen da Vienna. Ingresso +16.",
+   "url": "https://www.instagram.com/p/DgaZLwZAdur/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-druso-1207",
+   "title": "Afroremember",
+   "cat": "serate",
+   "start": "2026-12-07",
+   "place": "Druso, Ranica",
+   "desc": "Con DJ Nello, Mauri e Flaviano. Porte 22:30. 10 € online, 15 € in cassa.",
+   "url": "https://www.instagram.com/p/DgchrOFuPYb/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-druso-1208",
+   "title": "Siphonoforo in concerto",
+   "cat": "serate",
+   "start": "2026-12-08",
+   "place": "Druso, Ranica",
+   "desc": "Concerto ore 18, porte ore 17. Prevendita su Mailticket.",
+   "url": "https://www.instagram.com/reel/DgdV-oqAvyv/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-druso-0103",
+   "title": "Touch of Devil + 500 Horse Power",
+   "cat": "serate",
+   "start": "2027-01-03",
+   "place": "Druso, Ranica",
+   "desc": "Concerto metal ore 18.",
+   "url": "https://www.instagram.com/p/DgfHTziR6uV/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-daste-1206",
+   "title": "Tempi Morti: Pulsar Ensemble",
+   "cat": "serate",
+   "start": "2026-12-06",
+   "place": "Daste, Bergamo",
+   "desc": "Live dalle 21.",
+   "url": "https://www.instagram.com/p/DgfgkBsDPBq/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-daste-1207",
+   "title": "Conejo Night: Bad Bunny all night long",
+   "cat": "serate",
+   "start": "2026-12-07",
+   "place": "Daste, Bergamo",
+   "desc": "Dalle 22 till late. 10 € con drink.",
+   "url": "https://www.instagram.com/reel/DgdALq4skNG/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-daste-1211",
+   "title": "TRL2000",
+   "cat": "serate",
+   "start": "2026-12-11",
+   "place": "Daste, Bergamo",
+   "desc": "Dj set dalle 22.",
+   "url": "https://www.instagram.com/p/DgfgkBsDPBq/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-daste-1212",
+   "title": "Avanzi di Balera",
+   "cat": "serate",
+   "start": "2026-12-12",
+   "place": "Daste, Bergamo",
+   "desc": "Dj set dalle 22.",
+   "url": "https://www.instagram.com/p/DgfgkBsDPBq/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-daste-1213",
+   "title": "The Box: Techno Toast",
+   "cat": "serate",
+   "start": "2026-12-13",
+   "place": "Daste, Bergamo",
+   "desc": "Party dalle 12.",
+   "url": "https://www.instagram.com/p/DgfgkBsDPBq/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-daste-1219",
+   "title": "Lightroom di Natale",
+   "cat": "serate",
+   "start": "2026-12-19",
+   "place": "Daste, Bergamo",
+   "desc": "Party dalle 22.",
+   "url": "https://www.instagram.com/p/DgfgkBsDPBq/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-daste-1224",
+   "title": "Canta Indie Xmas Party",
+   "cat": "serate",
+   "start": "2026-12-24",
+   "place": "Daste, Bergamo",
+   "desc": "Dalle 21: tombolata, cantata e dj set, brindisi di mezzanotte.",
+   "url": "https://www.instagram.com/p/DgfgkBsDPBq/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-daste-1226",
+   "title": "Video Killed the Radio Star: 80’s party",
+   "cat": "serate",
+   "start": "2026-12-26",
+   "place": "Daste, Bergamo",
+   "desc": "Dj set dalle 22.",
+   "url": "https://www.instagram.com/p/DgfgkBsDPBq/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-sprint-1211",
+   "title": "Sprint Turns One con Roberto Intrallazzi",
+   "cat": "serate",
+   "start": "2026-12-11",
+   "place": "Sprint, Bergamo",
+   "desc": "Primo compleanno, only vinyl selection. Dalle 20 alle 1, Viale Giulio Cesare 18.",
+   "url": "https://www.instagram.com/p/DgX7cVwNUr7/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-zeroclub-1211",
+   "title": "Erasmus Party: Xmas Night",
+   "cat": "serate",
+   "start": "2026-12-11",
+   "place": "Zero Club, Bergamo",
+   "desc": "Dalle 23:30. Con Aegee card 12 €, entro l’1 15 €, dopo 18 €, sempre con drink.",
+   "url": "https://www.instagram.com/p/DgXhGIdJXIG/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-life-1205",
+   "title": "Mama: Reggaeton Night",
+   "cat": "serate",
+   "start": "2026-12-05",
+   "place": "Life Club, Rovetta",
+   "desc": "Con prenotazione donna omaggio e uomo 15 € entro le 00:30, poi 17 € con drink. 18+.",
+   "url": "https://www.instagram.com/p/DgU9yhtxecc/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-bolgia-1219",
+   "title": "Nico Moreno",
+   "cat": "serate",
+   "start": "2026-12-19",
+   "place": "Bolgia, Osio Sopra",
+   "desc": "Dalle 23:30 alle 6, main room. Con Alex Rubino, Brascø, Komatsu San, Giax. Lista 25 € con drink.",
+   "url": "https://www.instagram.com/reel/DgcqnJZoD_R/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-lab80-1206",
+   "title": "Giornata Pinocchio: Le avventure di Pinocchio",
+   "cat": "spettacoli",
+   "start": "2026-12-06",
+   "place": "Cult, Bergamo",
+   "desc": "Per i 200 anni di Collodi, dalle 16:30, con Caterina d’Amico e un ospite speciale.",
+   "url": "https://www.instagram.com/reel/DgdXPNykzsA/",
    "stato": "controllare"
   }
  ],
