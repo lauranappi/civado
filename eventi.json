@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-03",
+ "aggiornato": "2026-12-07",
  "eventi": [
   {
    "id": "s1",
@@ -10,196 +10,6 @@
    "place": "Accademia Carrara, Bergamo",
    "desc": "Progetto di committenze a cura di Maria Luisa Pacelli ed Elena Volpato.",
    "url": "https://www.arte.it/calendario-arte/bergamo/2026/12/05/",
-   "stato": "controllare"
-  },
-  {
-   "id": "nl-casacostez-1126",
-   "title": "Serata a Casa Costez: canta con Sissy",
-   "cat": "serate",
-   "start": "2026-11-26",
-   "place": "Casa Costez, Bergamo",
-   "desc": "Live e dj set, si canta con Sissy.",
-   "url": "https://www.instagram.com/p/DgIcUbgCPLz/",
-   "stato": "controllare"
-  },
-  {
-   "id": "nl-inkclub-1126",
-   "title": "Bubusettete + Space Jam",
-   "cat": "serate",
-   "start": "2026-11-26",
-   "place": "Ink Club, Bergamo",
-   "desc": "Teatro dalle 21:30 (porte 20), poi Space Jam. Gratis, soci Arci.",
-   "url": "https://www.instagram.com/p/DfzkDFcxPyY/",
-   "stato": "controllare"
-  },
-  {
-   "id": "nl-casacostez-1127",
-   "title": "Casa Costez: DJ Delima",
-   "cat": "serate",
-   "start": "2026-11-27",
-   "place": "Casa Costez, Bergamo",
-   "desc": "Dalle 21 live e dj set con DJ Delima, club dalle 22.",
-   "url": "https://www.instagram.com/p/DgIcUbgCPLz/",
-   "stato": "controllare"
-  },
-  {
-   "id": "nl-vibe-1127",
-   "title": "Active",
-   "cat": "serate",
-   "start": "2026-11-27",
-   "place": "Vibe Club, Treviolo",
-   "desc": "Serata Active al Vibe.",
-   "url": "https://www.instagram.com/p/DgDT_qojmfr/",
-   "stato": "controllare"
-  },
-  {
-   "id": "nl-capogiro-1127",
-   "title": "Vanity – The Divas Night",
-   "cat": "serate",
-   "start": "2026-11-27",
-   "place": "CaPoGiRo, Curno",
-   "desc": "Con Gio Bona e Cucky, privé Encore.",
-   "url": "https://www.instagram.com/p/DgDPRidDM6R/",
-   "stato": "controllare"
-  },
-  {
-   "id": "nl-hotelcostez-1127",
-   "title": "Friday Encore",
-   "cat": "serate",
-   "start": "2026-11-27",
-   "place": "Hotel Costez",
-   "desc": "Black Friday Encore. Comune e orario non indicati nel post.",
-   "url": "https://www.instagram.com/p/DgF3rHzCEg_/",
-   "stato": "da-confermare"
-  },
-  {
-   "id": "nl-inkclub-1127",
-   "title": "Safiye release party + Corinna",
-   "cat": "serate",
-   "start": "2026-11-27",
-   "place": "Ink Club, Bergamo",
-   "desc": "Porte ore 21, contributo all’ingresso, soci Arci.",
-   "url": "https://www.instagram.com/p/Df4_gCcl2Wi/",
-   "stato": "controllare"
-  },
-  {
-   "id": "nl-nikita-1127",
-   "title": "Take Over + Zona Olly tribute",
-   "cat": "serate",
-   "start": "2026-11-27",
-   "place": "Nikita, Grumello del Monte",
-   "desc": "Dalle 22:30, gratis fino a mezzanotte, poi donna 10 € e uomo 15 € con drink.",
-   "url": "https://www.instagram.com/p/DgDE77fpOWS/",
-   "stato": "controllare"
-  },
-  {
-   "id": "nl-druso-1127",
-   "title": "Filagosto Band Battle",
-   "cat": "serate",
-   "start": "2026-11-27",
-   "place": "Druso, Ranica",
-   "desc": "Live ore 21, ingresso libero. Aftershow dei Deneb.",
-   "url": "https://www.instagram.com/p/DgDms8ZAOxY/",
-   "stato": "controllare"
-  },
-  {
-   "id": "nl-lab80-1127",
-   "title": "Bouchra (in lingua originale)",
-   "cat": "spettacoli",
-   "start": "2026-11-27",
-   "place": "Sala dell’Orologio, Bergamo",
-   "desc": "Ore 21, VOS sottotitolato, rassegna A Practice of Freedom.",
-   "url": "https://www.instagram.com/p/DgJ1g2qjIUD/",
-   "stato": "controllare"
-  },
-  {
-   "id": "nl-casacostez-1128",
-   "title": "One Place, Two Souls",
-   "cat": "serate",
-   "start": "2026-11-28",
-   "place": "Casa Costez, Bergamo",
-   "desc": "Live dinner show dalle 21, club dalle 22.",
-   "url": "https://www.instagram.com/p/DgIcUbgCPLz/",
-   "stato": "controllare"
-  },
-  {
-   "id": "nl-vibe-1128",
-   "title": "Preset: Logic",
-   "cat": "serate",
-   "start": "2026-11-28",
-   "place": "Vibe Club, Treviolo",
-   "desc": "Logic dalle 21:30 a mezzanotte, poi Momento Lab.",
-   "url": "https://www.instagram.com/p/DgDT_qojmfr/",
-   "stato": "controllare"
-  },
-  {
-   "id": "nl-capogiro-1128",
-   "title": "Chéri",
-   "cat": "serate",
-   "start": "2026-11-28",
-   "place": "CaPoGiRo, Curno",
-   "desc": "Con Gio Bona e Salimei.",
-   "url": "https://www.instagram.com/p/DgDPRidDM6R/",
-   "stato": "controllare"
-  },
-  {
-   "id": "nl-hotelcostez-1128",
-   "title": "Playground",
-   "cat": "serate",
-   "start": "2026-11-28",
-   "place": "Hotel Costez",
-   "desc": "Saturday Playground. Comune e orario non indicati nel post.",
-   "url": "https://www.instagram.com/p/DgF3rHzCEg_/",
-   "stato": "da-confermare"
-  },
-  {
-   "id": "nl-inkclub-1128",
-   "title": "Skinhead Fest",
-   "cat": "serate",
-   "start": "2026-11-28",
-   "place": "Ink Club, Bergamo",
-   "desc": "Live di Scalpo, Sezione.8 e Calce Viva.",
-   "url": "https://www.instagram.com/reel/DgKMWA3xHt-/",
-   "stato": "controllare"
-  },
-  {
-   "id": "nl-nikita-1128",
-   "title": "Enter the Void: The Block",
-   "cat": "serate",
-   "start": "2026-11-28",
-   "place": "Nikita, Grumello del Monte",
-   "desc": "Con Savage Party, 00–04. Donna 15 €, uomo 20 € con drink.",
-   "url": "https://www.instagram.com/p/DgD0_iWhPmf/",
-   "stato": "controllare"
-  },
-  {
-   "id": "nl-loft-1128",
-   "title": "Serata a Loft: Dani Vescovi e Lapo Underground",
-   "cat": "serate",
-   "start": "2026-11-28",
-   "place": "Loft, Azzano San Paolo",
-   "desc": "Vinili e apericena 21–23, party 23–4. Omaggio con consumazione entro le 24, su prenotazione.",
-   "url": "https://www.instagram.com/reel/DfzPZPrtGfJ/",
-   "stato": "controllare"
-  },
-  {
-   "id": "nl-life-1128",
-   "title": "La notte delle classi 70-80-90",
-   "cat": "serate",
-   "start": "2026-11-28",
-   "place": "Life Club, Rovetta",
-   "desc": "Special guest Stagadet. Ingresso 18 € con drink, 18+.",
-   "url": "https://www.instagram.com/reel/DgDK8MwxPQ_/",
-   "stato": "controllare"
-  },
-  {
-   "id": "nl-druso-1129",
-   "title": "Malpaga Winter Night",
-   "cat": "serate",
-   "start": "2026-11-29",
-   "place": "Druso, Ranica",
-   "desc": "Cinque band dalle 16 alle 21, ingresso gratuito.",
-   "url": "https://www.instagram.com/p/DgFVpfxAE83/",
    "stato": "controllare"
   },
   {
@@ -345,16 +155,6 @@
    "stato": "da-confermare"
   },
   {
-   "id": "b1",
-   "title": "Marie Vaunt al Bolgia",
-   "cat": "serate",
-   "start": "2026-11-28",
-   "place": "Bolgia, Osio Sopra (BG) · dalle 23:00",
-   "desc": "Serata techno.",
-   "url": "https://www.bolgia.it/eventi/",
-   "stato": "controllato"
-  },
-  {
    "id": "b2",
    "title": "Chelina Manuhutu al Bolgia",
    "cat": "serate",
@@ -372,25 +172,6 @@
    "place": "Bolgia, Osio Sopra (BG)",
    "desc": "Serata techno.",
    "url": "https://www.bolgia.it/eventi/",
-   "stato": "controllato"
-  },
-  {
-   "id": "m1",
-   "title": "Thriller Experience, tributo a Michael Jackson",
-   "cat": "spettacoli",
-   "start": "2026-11-26",
-   "place": "Teatro Gavazzeni, Seriate",
-   "url": "https://www.mentelocale.it/bergamo/130116-thriller-experience-tributo-michael-jackson-gavazzeni.htm",
-   "stato": "controllare"
-  },
-  {
-   "id": "m2",
-   "title": "Alahor in Granata",
-   "cat": "spettacoli",
-   "start": "2026-11-27",
-   "place": "Teatro Sociale, Bergamo · ore 20:00",
-   "desc": "Opera del festival Donizetti Opera.",
-   "url": "https://www.teatrodonizetti.it/en/event/alahor-in-granata/2026-11-27/",
    "stato": "controllato"
   },
   {
@@ -623,34 +404,6 @@
    "stato": "controllare"
   },
   {
-   "id": "c13",
-   "title": "Alessandro Bergonzoni a gres art 671",
-   "cat": "corsi",
-   "start": "2026-11-27",
-   "place": "gres art 671, Bergamo · ore 18:30",
-   "desc": "Incontro.",
-   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/bergamo/alessandro-bergonzoni_306191/",
-   "stato": "controllare"
-  },
-  {
-   "id": "c14",
-   "title": "Conejo Night: Bad Bunny all night long",
-   "cat": "serate",
-   "start": "2026-11-27",
-   "place": "Daste, Bergamo · dalle 22:00",
-   "url": "https://www.dastebergamo.com/27-11-conejo-night-bad-bunny-all-night-long/",
-   "stato": "controllato"
-  },
-  {
-   "id": "c15",
-   "title": "Presente Prossimo: incontro con Nicola Lagioia",
-   "cat": "corsi",
-   "start": "2026-11-27",
-   "place": "Auditorium Cuminetti, Albino · ore 20:45",
-   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/albino/presente-prossimo-incontro-con-nicola-lagioia_307479/",
-   "stato": "controllare"
-  },
-  {
    "id": "c16",
    "title": "Il borgo di Natale",
    "cat": "feste",
@@ -661,115 +414,6 @@
    "stato": "controllare"
   },
   {
-   "id": "c17",
-   "title": "Kokedama di Natale",
-   "cat": "corsi",
-   "start": "2026-11-28",
-   "place": "Ca’ de Marche, Scanzorosciate · ore 16:30",
-   "desc": "Laboratorio natalizio.",
-   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/handmade/scanzorosciate/kokedama-di-natale-workshop-natalizio_307397/",
-   "stato": "controllare"
-  },
-  {
-   "id": "c18",
-   "title": "Le convenienze ed inconvenienze teatrali",
-   "cat": "spettacoli",
-   "start": "2026-11-28",
-   "place": "Teatro Donizetti, Bergamo · ore 20:00",
-   "desc": "Festival Donizetti Opera.",
-   "url": "https://www.teatrodonizetti.it/en/event/le-convenienze-ed-inconvenienze-teatrali/2026-11-28/",
-   "stato": "controllato"
-  },
-  {
-   "id": "c19",
-   "title": "Mercatino vintage di Baroneostu",
-   "cat": "feste",
-   "start": "2026-11-28",
-   "place": "Daste, Bergamo · 14:00–19:00",
-   "desc": "Ingresso libero.",
-   "url": "https://www.dastebergamo.com/28-11-mercatino-vintage-di-baroneostu/",
-   "stato": "controllato"
-  },
-  {
-   "id": "c20",
-   "title": "Punto e punta",
-   "cat": "ragazzi",
-   "start": "2026-11-28",
-   "place": "Teatro di Loreto, Bergamo · ore 16:30",
-   "desc": "Il Teatro delle Meraviglie, Pandemonium Teatro.",
-   "url": "https://www.pandemoniumteatro.org/il-teatro-delle-meraviglie-loreto/",
-   "stato": "controllato"
-  },
-  {
-   "id": "c21",
-   "title": "Savana Funk",
-   "cat": "spettacoli",
-   "start": "2026-11-28",
-   "place": "Druso, Ranica · ore 22:00",
-   "desc": "Concerto.",
-   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/ranica/savana-funk_307876/",
-   "stato": "controllare"
-  },
-  {
-   "id": "c22",
-   "title": "Sister Act",
-   "cat": "spettacoli",
-   "start": "2026-11-28",
-   "place": "Teatro Serassi, Villa d’Almè · ore 21:00",
-   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/villa-dalme/sister-act_306303/",
-   "stato": "controllare"
-  },
-  {
-   "id": "c23",
-   "title": "The Swing Home Night",
-   "cat": "serate",
-   "start": "2026-11-28",
-   "place": "Daste, Bergamo · 21:30–01:00",
-   "desc": "Swing e rock’n’roll con DJ set.",
-   "url": "https://www.dastebergamo.com/28-11-the-swing-home-night/",
-   "stato": "controllato"
-  },
-  {
-   "id": "c24",
-   "title": "Il brutto brutto anatroccolo",
-   "cat": "ragazzi",
-   "start": "2026-11-29",
-   "place": "Teatro di Loreto, Bergamo · ore 16:30",
-   "desc": "Il Teatro delle Meraviglie, Pandemonium Teatro.",
-   "url": "https://www.pandemoniumteatro.org/il-teatro-delle-meraviglie-loreto/",
-   "stato": "controllato"
-  },
-  {
-   "id": "c25",
-   "title": "In mezzo ai villaggi d’Europa: concerto e dialogo",
-   "cat": "corsi",
-   "start": "2026-11-29",
-   "place": "Daste, Bergamo · ore 10:30",
-   "desc": "A cura di Openarch.",
-   "url": "https://www.dastebergamo.com/29-11-in-mezzo-ai-villaggi-deuropa-concerto-e-dialogo/",
-   "stato": "controllato"
-  },
-  {
-   "id": "c26",
-   "title": "L’esule di Roma",
-   "cat": "spettacoli",
-   "start": "2026-11-29",
-   "place": "Teatro Donizetti, Bergamo · ore 15:30",
-   "desc": "Festival Donizetti Opera.",
-   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/bergamo/lesule-di-roma_305892/",
-   "stato": "controllare"
-  },
-  {
-   "id": "c27",
-   "title": "RaTaBlòtt, composizione per orecchie bambine",
-   "cat": "ragazzi",
-   "start": "2026-11-29",
-   "place": "Teatro San Giorgio, Bergamo · ore 10:45 e 16:30",
-   "desc": "Teatro Prova, da 1 a 4 anni.",
-   "url": "https://www.teatroprova.com/evento/giocarteatro-presenta-ratablott-composizione-per-orecchie-bambine/",
-   "stato": "controllato"
-  },
-  {
    "id": "c28",
    "title": "Sarnico Magic Christmas",
    "cat": "feste",
@@ -778,16 +422,6 @@
    "place": "Lungolago e centro storico, Sarnico",
    "url": "https://www.bergamonews.it/2026/11/11/a-bergamo-e-provincia-arrivano-i-primi-mercatini-e-villaggi-di-natale/933179/",
    "stato": "controllare"
-  },
-  {
-   "id": "c29",
-   "title": "È vietato piangere",
-   "cat": "ragazzi",
-   "start": "2026-11-29",
-   "place": "Teatro degli Storti, Alzano Lombardo · ore 16:30",
-   "desc": "Il Teatro delle Meraviglie, Pandemonium Teatro.",
-   "url": "https://www.pandemoniumteatro.org/il-teatro-delle-meraviglie-alzano/",
-   "stato": "controllato"
   },
   {
    "id": "c30",
@@ -2752,7 +2386,451 @@
    "desc": "Per i 200 anni di Collodi, dalle 16:30, con Caterina d’Amico e un ospite speciale.",
    "url": "https://www.instagram.com/reel/DgdXPNykzsA/",
    "stato": "controllare"
+  },
+  {
+   "id": "c183",
+   "title": "Trame di carta, fili di stile. Krizia",
+   "cat": "mostre",
+   "start": "2026-12-03",
+   "end": "2027-01-31",
+   "place": "Ex Ateneo, piazza Reginaldo Giuliani, Città Alta, Bergamo",
+   "url": "https://www.bibliotecamai.org/trame-di-carta-fili-di-stile-krizia/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c184",
+   "title": "Il giardino nascosto di Caterina",
+   "cat": "mostre",
+   "start": "2026-11-07",
+   "end": "2027-02-28",
+   "place": "Museo d’arte sacra San Martino, Alzano Lombardo",
+   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/alzano-lombardo/il-giardino-nascosto-di-caterina_307154/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c185",
+   "title": "Museo dei presepi di Gandino",
+   "cat": "mostre",
+   "start": "2026-11-01",
+   "end": "2027-02-28",
+   "place": "Musei della Basilica, Gandino",
+   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/arte/gandino/apertura-museo-dei-presepi-di-gandino_307676/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c186",
+   "title": "Lebensraum",
+   "cat": "spettacoli",
+   "start": "2027-02-04",
+   "place": "Teatro Donizetti, Bergamo · ore 20:30",
+   "url": "https://www.teatrodonizetti.it/wp-content/uploads/2026/05/Programma-LA-STAGIONE-DEI-TEATRI-26.27-elenco.pdf",
+   "stato": "controllato"
+  },
+  {
+   "id": "c187",
+   "title": "Flash mob degli elfi aspettando Santa Lucia",
+   "cat": "ragazzi",
+   "start": "2026-12-08",
+   "place": "ChorusLife, Bergamo · ore 15:00",
+   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/flash-mob-degli-elfi-in-attesa-di-santa-lucia_308181/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c188",
+   "title": "Santa Lucia e il Brigadiere Spezzaferro",
+   "cat": "ragazzi",
+   "start": "2026-12-08",
+   "place": "Teatro Gelmi, Presezzo · ore 16:30",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/spettacoli-bergamo/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c189",
+   "title": "Dolce Natale, la luce delle feste",
+   "cat": "feste",
+   "start": "2026-12-08",
+   "place": "Centro storico, Casnigo",
+   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/casnigo/dolce-natale-la-luce-delle-feste_308090/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c190",
+   "title": "Mercatini natalizi a Rovetta",
+   "cat": "feste",
+   "start": "2026-12-08",
+   "place": "Piazza Ferrari, Rovetta · 08:00–18:00",
+   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/bambini/rovetta/mercatini-natalizi-a-rovetta_307927/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c191",
+   "title": "Metropolis, un secolo dopo",
+   "cat": "corsi",
+   "start": "2026-12-09",
+   "place": "Cinema San Marco, Bergamo · ore 15:00",
+   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bergamo/il-male-non-esiste-lo-scontro-tra-comunita-e-logiche-di-sviluppo_307834/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c192",
+   "title": "Brufenocene",
+   "cat": "spettacoli",
+   "start": "2026-12-10",
+   "place": "NXT Station, Bergamo · ore 21:00",
+   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/bergamo/fill-pill_305124/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c193",
+   "title": "Presente Prossimo: incontro con Marcello Fois",
+   "cat": "corsi",
+   "start": "2026-12-11",
+   "place": "Auditorium scuola primaria, Clusone",
+   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/clusone/presente-prossimo-incontro-con-marcello-fois_307482/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c194",
+   "title": "Filosofare dalla Ripa: la democrazia e il limite necessario",
+   "cat": "corsi",
+   "start": "2026-12-11",
+   "place": "Ex Convento della Ripa, Albino · ore 20:30",
+   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/incontri/albino/filosofare-dalla-ripa-la-democrazia-e-il-limite-necessario_307175/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c195",
+   "title": "Buona mista social ska",
+   "cat": "spettacoli",
+   "start": "2026-12-11",
+   "place": "Teatro Filodrammatici, Treviglio · ore 21:00",
+   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/treviglio/buona-mista-social-ska_306616/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c196",
+   "title": "Il cielo di Santa Lucia",
+   "cat": "ragazzi",
+   "start": "2026-12-11",
+   "place": "Teatro Mons. Tomasini, Clusone · ore 17:00",
+   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/spettacoli/clusone/il-cielo-di-santa-lucia_308119/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c197",
+   "title": "Il silenzio è cosa viva",
+   "cat": "spettacoli",
+   "start": "2026-12-11",
+   "place": "Teatro Fondazione Rubini, Romano di Lombardia · ore 20:45",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/spettacoli-bergamo/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c198",
+   "title": "La notte più lunga dell’anno",
+   "cat": "ragazzi",
+   "start": "2026-12-12",
+   "place": "Cineteatro Gavazzeni, Seriate · ore 16:30",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/spettacoli-bergamo/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c199",
+   "title": "Tradimenti",
+   "cat": "spettacoli",
+   "start": "2026-12-12",
+   "place": "Teatro Filodrammatici, Treviglio · ore 21:00",
+   "url": "https://www.ecodibergamo.it/eventi/data/2026/12/12/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c200",
+   "title": "Match di improvvisazione teatrale",
+   "cat": "spettacoli",
+   "start": "2026-12-12",
+   "place": "Teatro Agorà, Mozzo · ore 21:00",
+   "url": "https://www.ecodibergamo.it/eventi/data/2026/12/12/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c201",
+   "title": "Morricone for Christmas",
+   "cat": "spettacoli",
+   "start": "2026-12-12",
+   "place": "Piazza Umberto I, Sarnico · ore 15:30",
+   "url": "https://www.ecodibergamo.it/eventi/data/2026/12/12/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c202",
+   "title": "Concerto di Natale in Basilica a Gandino",
+   "cat": "spettacoli",
+   "start": "2026-12-12",
+   "place": "Basilica di Santa Maria Assunta, Gandino · ore 20:45",
+   "url": "https://www.ecodibergamo.it/eventi/data/2026/12/12/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c203",
+   "title": "Mercatini di Natale di Carobbio degli Angeli",
+   "cat": "feste",
+   "start": "2026-12-13",
+   "place": "Via Campolungo, Carobbio degli Angeli · 09:30–17:30",
+   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/carobbio-degli-angeli/mercatini-di-natale-a-carobbio-degli-angeli_306790/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c204",
+   "title": "Leffeinverno, il paese dei balocchi",
+   "cat": "feste",
+   "start": "2026-12-13",
+   "place": "Centro storico, Leffe · 10:00–18:30",
+   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/leffe/leffeinverno-il-paese-dei-balocchi_308202/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c205",
+   "title": "Natale d’incanto",
+   "cat": "feste",
+   "start": "2026-12-13",
+   "place": "Ponte San Pietro · 10:30–18:00",
+   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/ponte-san-pietro/natale-dincanto_307946/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c206",
+   "title": "Pedrengo Center Village",
+   "cat": "feste",
+   "start": "2026-12-13",
+   "place": "Piazza Europa Unita, Pedrengo · 08:30–17:30",
+   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/manifestazioni/pedrengo/pedrengo-center-village-aspettando-il-natale-2026_306846/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c207",
+   "title": "Stanchi di guerra",
+   "cat": "spettacoli",
+   "start": "2026-12-17",
+   "place": "Sala comunale, Azzano San Paolo · ore 20:30",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/spettacoli-bergamo/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c208",
+   "title": "Fashion Victims",
+   "cat": "spettacoli",
+   "start": "2026-12-19",
+   "place": "Teatro di Loreto, Bergamo · ore 21:00",
+   "url": "https://www.vivaticket.com/it/ticket/fashion-victims-l-ultima-moda/313282",
+   "stato": "controllare"
+  },
+  {
+   "id": "c209",
+   "title": "La tregua di Natale",
+   "cat": "spettacoli",
+   "start": "2026-12-19",
+   "place": "Cinema Teatro San Giovanni Bosco, Morengo · ore 21:00",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/spettacoli-bergamo/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c210",
+   "title": "La lettera di Natale con il battello",
+   "cat": "ragazzi",
+   "start": "2026-12-19",
+   "place": "Piazza San Paolo, Sarnico · ore 15:30",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/spettacoli-bergamo/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c211",
+   "title": "Villaggio di Natale di Peia",
+   "cat": "feste",
+   "start": "2026-12-20",
+   "place": "Centro di Peia · 09:30–19:30",
+   "url": "https://www.eventi.bergamo.it/villaggio-di-natale-centro-paese-peia/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c212",
+   "title": "Concerto per i 20 anni: «Note di un viaggio»",
+   "cat": "spettacoli",
+   "start": "2026-12-26",
+   "place": "Almenno San Bartolomeo",
+   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/musica/almenno-san-bartolomeo/note-di-un-viaggio-che-dura-20-anni_299604/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c213",
+   "title": "Volley: ChorusLife Bergamo contro Uyba, XMas Match",
+   "cat": "ragazzi",
+   "start": "2026-12-26",
+   "place": "ChorusLife Arena, Bergamo",
+   "url": "https://arena.choruslife.com/en/events/xmas-match-lvf-a1-fineco-pallavolo-femminile-choruslife-volley-bergamo-vs-laica-cioccolato-uyba/",
+   "stato": "controllato"
+  },
+  {
+   "id": "c214",
+   "title": "Burattini Baraca & Böratì a Medolago",
+   "cat": "ragazzi",
+   "start": "2026-12-27",
+   "place": "Medolago · ore 14:30",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/spettacoli-bergamo/pagina/2/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c215",
+   "title": "Omaggio a Béla Tarr",
+   "cat": "spettacoli",
+   "start": "2026-12-28",
+   "place": "CULT!, Palazzo della Libertà, Bergamo · ore 21:00",
+   "url": "https://www.ecodibergamo.it/eventi/eppen/dettaglio/cinema/bergamo/omaggio-a-bela-tarr_307228/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c216",
+   "title": "Spettacolo pirotecnico di Capodanno a Ponte San Pietro",
+   "cat": "feste",
+   "start": "2027-01-01",
+   "place": "Piazza della Libertà, Ponte San Pietro · ore 19:30",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/spettacoli-bergamo/pagina/2/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c217",
+   "title": "Delitto sull’isola delle capre",
+   "cat": "spettacoli",
+   "start": "2027-01-05",
+   "place": "Teatro San Zenone, Cene · ore 20:45",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/spettacoli-bergamo/pagina/2/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c218",
+   "title": "Lo schiaccianoci, compagnia Almatanz",
+   "cat": "spettacoli",
+   "start": "2027-01-06",
+   "place": "Cineteatro di Colognola, Bergamo · ore 17:00",
+   "url": "https://www.ticketone.it/event/lo-schiaccianoci-compagnia-almatanz-teatro-colognola-21514406/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c219",
+   "title": "Heimi Games Adventure Show",
+   "cat": "spettacoli",
+   "start": "2027-01-14",
+   "place": "Cineteatro di Colognola, Bergamo · ore 21:00",
+   "url": "https://www.ticketone.it/event/heimi-games-teatro-colognola-21931834/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c220",
+   "title": "Piccolo gesto",
+   "cat": "spettacoli",
+   "start": "2027-01-16",
+   "place": "Cineteatro Gavazzeni, Seriate · ore 16:30",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/spettacoli-bergamo/pagina/3/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c221",
+   "title": "Michele Mezzanotte. Tutto ok",
+   "cat": "spettacoli",
+   "start": "2027-01-16",
+   "place": "Cineteatro di Colognola, Bergamo · ore 21:00",
+   "url": "https://www.ticketone.it/event/michele-mezzanotte-tutto-ok-teatro-colognola-21939486/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c222",
+   "title": "Abbracciati nel tango",
+   "cat": "spettacoli",
+   "start": "2027-01-16",
+   "place": "Circolo Fratellanza, Casnigo · ore 21:00",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/spettacoli-bergamo/pagina/3/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c223",
+   "title": "Io Marte tu Mercole, con Camba e Fubelli",
+   "cat": "spettacoli",
+   "start": "2027-01-22",
+   "place": "Cineteatro di Colognola, Bergamo · ore 21:00",
+   "url": "https://www.ticketone.it/event/federica-camba-e-gianluca-scintilla-fubelli-io-marte-tu-mercole-r-evolution-teatro-colognola-21603778/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c224",
+   "title": "Polvere umana",
+   "cat": "spettacoli",
+   "start": "2027-01-23",
+   "place": "Teatro di Loreto, Bergamo · ore 21:00",
+   "url": "https://www.vivaticket.com/it/ticket/polvere-umana/313303",
+   "stato": "controllare"
+  },
+  {
+   "id": "c225",
+   "title": "Walter Veltroni. Le emozioni che abbiamo vissuto",
+   "cat": "spettacoli",
+   "start": "2027-01-23",
+   "place": "Cineteatro Gavazzeni, Seriate · ore 21:00",
+   "url": "https://www.ticketone.it/event/walter-veltroni-le-emozioni-che-abbiamo-vissuto-gli-anni-70-sole-e-luna-cineteatro-gavazzeni-21974270/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c226",
+   "title": "Tra rete e realtà",
+   "cat": "spettacoli",
+   "start": "2027-01-30",
+   "place": "Circolo Fratellanza, Casnigo · ore 16:00",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/spettacoli-bergamo/pagina/3/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c227",
+   "title": "E io ci gioco",
+   "cat": "ragazzi",
+   "start": "2027-01-30",
+   "place": "Teatro di Loreto, Bergamo · ore 16:30",
+   "url": "https://www.vivaticket.com/it/ticket/e-io-ci-gioco/313280",
+   "stato": "controllare"
+  },
+  {
+   "id": "c228",
+   "title": "Delirio di condominio, commedia dialettale",
+   "cat": "spettacoli",
+   "start": "2027-01-30",
+   "place": "Cinema Teatro Centrale, Leffe · ore 20:45",
+   "url": "https://www.eventi.bergamo.it/calendario/categoria/spettacoli-bergamo/pagina/3/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c229",
+   "title": "Giada Parisi. Disagiada",
+   "cat": "spettacoli",
+   "start": "2027-01-30",
+   "place": "Cineteatro di Colognola, Bergamo · ore 21:00",
+   "url": "https://www.ticketone.it/event/giada-parisi-disagiada-teatro-colognola-22121325/",
+   "stato": "controllare"
+  },
+  {
+   "id": "c230",
+   "title": "Ahmm! Per mangiarti meglio",
+   "cat": "ragazzi",
+   "start": "2027-01-31",
+   "place": "Teatro di Loreto, Bergamo · ore 16:30",
+   "url": "https://www.vivaticket.com/it/ticket/aahhmm-per-mangiarti-meglio/313277",
+   "stato": "controllare"
+  },
+  {
+   "id": "c231",
+   "title": "Roberta Bruzzone. Menti in trappola",
+   "cat": "spettacoli",
+   "start": "2027-02-03",
+   "place": "Cineteatro Gavazzeni, Seriate · ore 21:00",
+   "url": "https://www.ticketone.it/event/roberta-bruzzone-menti-in-trappola-cineteatro-gavazzeni-22391553/",
+   "stato": "controllare"
   }
  ],
- "evidenza": "m3"
+ "evidenza": "c44"
 }
