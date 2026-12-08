@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-08",
  "eventi": [
   {
    "id": "s1",
@@ -2830,6 +2830,256 @@
    "place": "Cineteatro Gavazzeni, Seriate · ore 21:00",
    "url": "https://www.ticketone.it/event/roberta-bruzzone-menti-in-trappola-cineteatro-gavazzeni-22391553/",
    "stato": "controllare"
+  },
+  {
+   "id": "nl-capogiro-1211",
+   "title": "Extasi",
+   "cat": "serate",
+   "start": "2026-12-11",
+   "place": "CaPoGiRo, Curno",
+   "desc": "Sound by Gio Bona & White BB, club voice Tony D. Privé Iconic. Tavoli al 375 6399960.",
+   "url": "https://www.instagram.com/p/Dgp3PnOCLBz/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-capogiro-1212",
+   "title": "Call Me Baby",
+   "cat": "serate",
+   "start": "2026-12-12",
+   "place": "CaPoGiRo, Curno",
+   "desc": "Sound by Mare & White BB, club voice Franceska. Privé BSK.",
+   "url": "https://www.instagram.com/p/Dgp3PnOCLBz/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-casacostez-1231",
+   "title": "New Year’s Gala",
+   "cat": "serate",
+   "start": "2026-12-31",
+   "place": "Casa Costez, Bergamo",
+   "desc": "Cena di gala dalle 21 (150 €), party dalle 23:30 (30 € con consumazione).",
+   "url": "https://www.instagram.com/p/DgqAK-hF_FA/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-nikita-1211",
+   "title": "Viper + Ventitré: Street Culto",
+   "cat": "serate",
+   "start": "2026-12-11",
+   "place": "Nikita, Grumello del Monte",
+   "desc": "Live Street Culto; gratis 22:30–24, poi donna 10 €, uomo 15 € con drink.",
+   "url": "https://www.instagram.com/p/DgmlxG5nW4H/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-nikita-1212",
+   "title": "Enter the Void w/ Touch Me",
+   "cat": "serate",
+   "start": "2026-12-12",
+   "place": "Nikita, Grumello del Monte",
+   "desc": "The Block con Palmas Night. 00–04, donna 15 €, uomo 20 € con drink.",
+   "url": "https://www.instagram.com/p/DgmsnuapJ5z/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-bobadilla-1211",
+   "title": "Besame",
+   "cat": "serate",
+   "start": "2026-12-11",
+   "place": "Bobadilla, Dalmine",
+   "desc": "Calendario di dicembre del Bobadilla.",
+   "url": "https://www.instagram.com/p/Dgp45rslAa5/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-bobadilla-1212",
+   "title": "Savage",
+   "cat": "serate",
+   "start": "2026-12-12",
+   "place": "Bobadilla, Dalmine",
+   "desc": "Calendario di dicembre del Bobadilla.",
+   "url": "https://www.instagram.com/p/Dgp45rslAa5/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-bobadilla-1218",
+   "title": "Euphoria",
+   "cat": "serate",
+   "start": "2026-12-18",
+   "place": "Bobadilla, Dalmine",
+   "desc": "Calendario di dicembre del Bobadilla.",
+   "url": "https://www.instagram.com/p/Dgp45rslAa5/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-bobadilla-1219",
+   "title": "Calentón",
+   "cat": "serate",
+   "start": "2026-12-19",
+   "place": "Bobadilla, Dalmine",
+   "desc": "Calendario di dicembre del Bobadilla.",
+   "url": "https://www.instagram.com/p/Dgp45rslAa5/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-bobadilla-1225",
+   "title": "Viper",
+   "cat": "serate",
+   "start": "2026-12-25",
+   "place": "Bobadilla, Dalmine",
+   "desc": "Calendario di dicembre del Bobadilla.",
+   "url": "https://www.instagram.com/p/Dgp45rslAa5/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-bobadilla-1226",
+   "title": "Urban OG",
+   "cat": "serate",
+   "start": "2026-12-26",
+   "place": "Bobadilla, Dalmine",
+   "desc": "Calendario di dicembre del Bobadilla.",
+   "url": "https://www.instagram.com/p/Dgp45rslAa5/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-loft-1212",
+   "title": "Loft: Dani Vescovi",
+   "cat": "serate",
+   "start": "2026-12-12",
+   "place": "Loft, Azzano San Paolo",
+   "desc": "Vinili e apericena 21–23, party 23–4. Omaggio con consumazione entro le 24, su prenotazione.",
+   "url": "https://www.instagram.com/p/DgnWtyvtY3-/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-life-1219",
+   "title": "Trap",
+   "cat": "serate",
+   "start": "2026-12-19",
+   "place": "Life Club, Rovetta",
+   "desc": "Con prenotazione 18 € con drink entro le 00:30, poi 20 €. 16+.",
+   "url": "https://www.instagram.com/p/DgnKSxkI4K-/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-bolgia-1226",
+   "title": "Happy B-Day Dylan 33 Years",
+   "cat": "serate",
+   "start": "2026-12-26",
+   "place": "Bolgia, Osio Sopra",
+   "desc": "Dalle 23, Tatanka, Killer Faber, Ginger, Juri Carera. Gratis in lista entro le 23:30.",
+   "url": "https://www.instagram.com/p/Dghel4KtFOs/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-druso-1211",
+   "title": "Tonino Carotone in concerto",
+   "cat": "serate",
+   "start": "2026-12-11",
+   "place": "Druso, Ranica",
+   "desc": "Porte 20:30, live 22. Pre e aftershow Ozza DJ. Prevendita su Mailticket.",
+   "url": "https://www.instagram.com/p/Dgr-uJAMo-l/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-druso-0131",
+   "title": "Rino’s, tributo a Rino Gaetano",
+   "cat": "serate",
+   "start": "2027-01-31",
+   "place": "Druso, Ranica",
+   "desc": "Porte 17, live 18. Prevendita su Mailticket.",
+   "url": "https://www.instagram.com/p/DghgW37hAaJ/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-zeroclub-1212",
+   "title": "NØID w/ Nofex + Step Up",
+   "cat": "serate",
+   "start": "2026-12-12",
+   "place": "Zero Club, Bergamo",
+   "desc": "Main room house e tech house, club room Step Up.",
+   "url": "https://www.instagram.com/p/DgiQ0P5ofcU/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-zeroclub-1218",
+   "title": "Levels: The EDM Golden Era",
+   "cat": "serate",
+   "start": "2026-12-18",
+   "place": "Zero Club, Bergamo",
+   "desc": "Main room.",
+   "url": "https://www.instagram.com/p/DgiQ0P5ofcU/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-zeroclub-1219",
+   "title": "Premiere + Circle",
+   "cat": "serate",
+   "start": "2026-12-19",
+   "place": "Zero Club, Bergamo",
+   "desc": "Main room trap e hip hop, club room Circle.",
+   "url": "https://www.instagram.com/p/DgiQ0P5ofcU/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-zeroclub-1222",
+   "title": "Aloha",
+   "cat": "serate",
+   "start": "2026-12-22",
+   "place": "Zero Club, Bergamo",
+   "desc": "Main room, hits.",
+   "url": "https://www.instagram.com/p/DgiQ0P5ofcU/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-zeroclub-1223",
+   "title": "Iconic",
+   "cat": "serate",
+   "start": "2026-12-23",
+   "place": "Zero Club, Bergamo",
+   "desc": "Main room hip hop, trap, jersey.",
+   "url": "https://www.instagram.com/p/DgiQ0P5ofcU/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-zeroclub-1225",
+   "title": "Hidden Hell",
+   "cat": "serate",
+   "start": "2026-12-25",
+   "place": "Zero Club, Bergamo",
+   "desc": "Main room hard techno e hardcore.",
+   "url": "https://www.instagram.com/p/DgiQ0P5ofcU/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-zeroclub-1226",
+   "title": "Crøma + Bar Florio",
+   "cat": "serate",
+   "start": "2026-12-26",
+   "place": "Zero Club, Bergamo",
+   "desc": "Main room hip hop e trap, club room Bar Florio.",
+   "url": "https://www.instagram.com/p/DgiQ0P5ofcU/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-zeroclub-1231",
+   "title": "Capodanno: NØID + Crøma",
+   "cat": "serate",
+   "start": "2026-12-31",
+   "place": "Zero Club, Bergamo",
+   "desc": "Main room house e tech house, club room Crøma.",
+   "url": "https://www.instagram.com/p/DgiQ0P5ofcU/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-lab80-1214",
+   "title": "Non desiderare la donna d’altri (Kieślowski)",
+   "cat": "spettacoli",
+   "start": "2026-12-14",
+   "place": "Lab 80, Bergamo",
+   "desc": "Rassegna Lo Schermo Bianco, versione originale. Giorno ricavato da “lunedì”.",
+   "url": "https://www.instagram.com/p/DgpfNTtEwDt/",
+   "stato": "da-confermare"
   }
  ],
  "evidenza": "c44"
