@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-08",
+ "aggiornato": "2026-12-11",
  "eventi": [
   {
    "id": "s1",
@@ -10,16 +10,6 @@
    "place": "Accademia Carrara, Bergamo",
    "desc": "Progetto di committenze a cura di Maria Luisa Pacelli ed Elena Volpato.",
    "url": "https://www.arte.it/calendario-arte/bergamo/2026/12/05/",
-   "stato": "controllare"
-  },
-  {
-   "id": "nl-inkclub-1201",
-   "title": "Serata giochi all’Ink Club",
-   "cat": "serate",
-   "start": "2026-12-01",
-   "place": "Ink Club, Bergamo",
-   "desc": "Scacchi, briscola e scopa.",
-   "url": "https://www.instagram.com/reel/DgKMWA3xHt-/",
    "stato": "controllare"
   },
   {
@@ -1928,16 +1918,6 @@
    "stato": "controllare"
   },
   {
-   "id": "nl-casacostez-1203",
-   "title": "Casa Costez: canta con Blond DJ",
-   "cat": "serate",
-   "start": "2026-12-03",
-   "place": "Casa Costez, Bergamo",
-   "desc": "Si canta con Blond DJ.",
-   "url": "https://www.instagram.com/p/DgdCrdtF5hM/",
-   "stato": "controllare"
-  },
-  {
    "id": "nl-casacostez-1204",
    "title": "Casa Costez: live dinner show",
    "cat": "serate",
@@ -1955,16 +1935,6 @@
    "place": "Casa Costez, Bergamo",
    "desc": "Live dinner show, dalla cena al club.",
    "url": "https://www.instagram.com/p/DgdCrdtF5hM/",
-   "stato": "controllare"
-  },
-  {
-   "id": "nl-inkclub-1203",
-   "title": "Corpi in guerra + Samu & The Savoyards",
-   "cat": "serate",
-   "start": "2026-12-03",
-   "place": "Ink Club, Bergamo",
-   "desc": "Talk 21 su antispecismo con LAV Bergamo, live acustico 22:30. Soci Arci.",
-   "url": "https://www.instagram.com/p/DgXCMLYiIok/",
    "stato": "controllare"
   },
   {
@@ -3077,8 +3047,348 @@
    "cat": "spettacoli",
    "start": "2026-12-14",
    "place": "Lab 80, Bergamo",
-   "desc": "Rassegna Lo Schermo Bianco, versione originale. Giorno ricavato da “lunedì”.",
-   "url": "https://www.instagram.com/p/DgpfNTtEwDt/",
+   "desc": "Rassegna Lo Schermo Bianco, versione originale, ore 21.",
+   "url": "https://www.instagram.com/p/DgzCO_ckdok/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-vibe-1211",
+   "title": "Offline con Wheats",
+   "cat": "serate",
+   "start": "2026-12-11",
+   "place": "Vibe Club, Treviolo",
+   "desc": "Dalle mezzanotte alle 5, special guest Wheats.",
+   "url": "https://www.instagram.com/p/DgsYmkiDl4_/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-vibe-1212",
+   "title": "Preset: Pezzaband + Dance Revenge",
+   "cat": "serate",
+   "start": "2026-12-12",
+   "place": "Vibe Club, Treviolo",
+   "desc": "Tributo 883 live alle 21:30, gratis fino alle 23:30; poi Dance Revenge, 10 €.",
+   "url": "https://www.instagram.com/reel/DgxppM_I372/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-hotelcostez-1211",
+   "title": "Festina Festosa",
+   "cat": "serate",
+   "start": "2026-12-11",
+   "place": "Hotel Costez",
+   "desc": "In collaborazione con Schivardi. Comune e orario non indicati nel post.",
+   "url": "https://www.instagram.com/p/DgvEVv4iFq9/",
+   "stato": "da-confermare"
+  },
+  {
+   "id": "nl-hotelcostez-1212",
+   "title": "Trap, hip hop e reggaeton",
+   "cat": "serate",
+   "start": "2026-12-12",
+   "place": "Hotel Costez",
+   "desc": "Comune e orario non indicati nel post.",
+   "url": "https://www.instagram.com/p/DgvEVv4iFq9/",
+   "stato": "da-confermare"
+  },
+  {
+   "id": "nl-druso-1212",
+   "title": "Be Stupid",
+   "cat": "serate",
+   "start": "2026-12-12",
+   "place": "Druso, Ranica",
+   "desc": "Trash party: porte 22:30, party 23. 10 € online, 15 € in cassa.",
+   "url": "https://www.instagram.com/p/DgswxxsMvIL/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-druso-1213",
+   "title": "I musicisti di Guccini",
+   "cat": "serate",
+   "start": "2026-12-13",
+   "place": "Druso, Ranica",
+   "desc": "Flaco Biondini, Ellade Bandini e Nik Mazzucconi. Porte 17, live 18.",
+   "url": "https://www.instagram.com/reel/DgvVd59AfsI/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-druso-1226",
+   "title": "Natale in Balera",
+   "cat": "serate",
+   "start": "2026-12-26",
+   "place": "Druso, Ranica",
+   "desc": "Dalle 17:30 all’1, ingresso gratuito: Lanto, Skål brass party, dj set dalle 21.",
+   "url": "https://www.instagram.com/p/DgzttXbAOd8/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-druso-0312",
+   "title": "Lou Marini & The Italian Groovers",
+   "cat": "serate",
+   "start": "2027-03-12",
+   "place": "Druso, Ranica",
+   "desc": "Porte 20, live 21:30. Prevendita su Mailticket.",
+   "url": "https://www.instagram.com/p/DgvCcCZM4gI/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-daste-1216",
+   "title": "Simonetta Musitano: Cerco solo divertimento",
+   "cat": "serate",
+   "start": "2026-12-16",
+   "place": "Daste, Bergamo",
+   "desc": "Stand up comedy dalle 21. Biglietti al link in bio.",
+   "url": "https://www.instagram.com/p/Dgu9VlCNyEG/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-bolgia-1225",
+   "title": "Christmas Event con Leon",
+   "cat": "serate",
+   "start": "2026-12-25",
+   "place": "Bolgia, Osio Sopra",
+   "desc": "Dalle 23:30 alle 6. Lista 20 € con drink.",
+   "url": "https://www.instagram.com/reel/DgxQhkOoucd/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-bolgia-1231",
+   "title": "Capodanno Bolgia",
+   "cat": "serate",
+   "start": "2026-12-31",
+   "place": "Bolgia, Osio Sopra",
+   "desc": "Dalle 23:30 alle 12: Zatox, S*I*N*K, Technobus. Entro 24:30 20 €, dopo 25 € con drink.",
+   "url": "https://www.instagram.com/reel/Dgur1r0tD8m/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-cus-1211",
+   "title": "CUSBG Party: Xmas Prom Night",
+   "cat": "serate",
+   "start": "2026-12-11",
+   "place": "CUS Bergamo, Dalmine",
+   "desc": "20–24. Ingresso gratuito con registrazione obbligatoria.",
+   "url": "https://www.instagram.com/p/DgzCSTPiK23/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-tiky-1211",
+   "title": "Eclipse",
+   "cat": "serate",
+   "start": "2026-12-11",
+   "place": "Tiky Klub, Seriate",
+   "desc": "23:30–4. 10 € donna, 15 € uomo con drink entro l’1.",
+   "url": "https://www.instagram.com/p/DgzCSTPiK23/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-thanka-1211",
+   "title": "Noche Latina",
+   "cat": "serate",
+   "start": "2026-12-11",
+   "place": "Thanka, Seriate",
+   "desc": "22–2:30, 10 € con drink.",
+   "url": "https://www.instagram.com/p/DgzCSTPiK23/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-mint-1211",
+   "title": "Chéri",
+   "cat": "serate",
+   "start": "2026-12-11",
+   "place": "MINT, Chiuduno",
+   "desc": "Dj set dalle 21.",
+   "url": "https://www.instagram.com/p/DgzCSTPiK23/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-hype-1211",
+   "title": "The Afterparty by Gabass Boyz",
+   "cat": "serate",
+   "start": "2026-12-11",
+   "place": "Hype Club, Cortenuova",
+   "desc": "Mezzanotte–5, ticket online.",
+   "url": "https://www.instagram.com/p/DgzCSTPiK23/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-garota-1211",
+   "title": "Traviesa",
+   "cat": "serate",
+   "start": "2026-12-11",
+   "place": "Garota de Ipanema, Curno",
+   "desc": "Mezzanotte–5, ingresso donna gratuito.",
+   "url": "https://www.instagram.com/p/DgzCSTPiK23/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-queen-1211",
+   "title": "DiscoDance Single Party",
+   "cat": "serate",
+   "start": "2026-12-11",
+   "place": "Queen Club, Seriate",
+   "desc": "22:30–3:30, 10 € con drink entro le 23:30.",
+   "url": "https://www.instagram.com/p/DgzCSTPiK23/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-ninfea-1211",
+   "title": "Bucolic Party",
+   "cat": "serate",
+   "start": "2026-12-11",
+   "place": "Ninfea Social Club, Sorisole",
+   "desc": "Dalle 20:30.",
+   "url": "https://www.instagram.com/p/DgzCSTPiK23/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-officina-1211",
+   "title": "MammaMia",
+   "cat": "serate",
+   "start": "2026-12-11",
+   "place": "Officina Panarari, Treviglio",
+   "desc": "22–2, free entry.",
+   "url": "https://www.instagram.com/p/DgzCSTPiK23/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-decibel-1211",
+   "title": "Latin Night",
+   "cat": "serate",
+   "start": "2026-12-11",
+   "place": "Decibel Club, Chignolo d’Isola",
+   "desc": "Dalle 22, 13 € con drink.",
+   "url": "https://www.instagram.com/p/DgzCSTPiK23/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-setai-1212",
+   "title": "Merci con 22Simba",
+   "cat": "serate",
+   "start": "2026-12-12",
+   "place": "Setai Club, Orio al Serio",
+   "desc": "23:30–4, 25 € con drink.",
+   "url": "https://www.instagram.com/p/DgzCSTPiK23/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-thanka-1212",
+   "title": "Kawabonga",
+   "cat": "serate",
+   "start": "2026-12-12",
+   "place": "Thanka, Seriate",
+   "desc": "23:30–4. 15 € con drink entro le 00:30, poi 20 €. 16+.",
+   "url": "https://www.instagram.com/p/DgzCSTPiK23/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-hype-1212",
+   "title": "Into The Hype",
+   "cat": "serate",
+   "start": "2026-12-12",
+   "place": "Hype Club, Cortenuova",
+   "desc": "Mezzanotte–4:30, ticket online.",
+   "url": "https://www.instagram.com/p/DgzCSTPiK23/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-sabbie-1212",
+   "title": "Sabbie Explosion",
+   "cat": "serate",
+   "start": "2026-12-12",
+   "place": "Sabbie Mobili, Chignolo d’Isola",
+   "desc": "23:30–4, ingresso gratuito entro mezzanotte.",
+   "url": "https://www.instagram.com/p/DgzCSTPiK23/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-unplug-1212",
+   "title": "Sommet",
+   "cat": "serate",
+   "start": "2026-12-12",
+   "place": "Unplug, Bergamo",
+   "desc": "21:30–24, ingresso gratuito con consumazione obbligatoria.",
+   "url": "https://www.instagram.com/p/DgzCSTPiK23/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-queen-1212",
+   "title": "Chewing Gum",
+   "cat": "serate",
+   "start": "2026-12-12",
+   "place": "Queen Club, Seriate",
+   "desc": "22:30–4. Donna omaggio entro le 23, 13 € con drink entro mezzanotte.",
+   "url": "https://www.instagram.com/p/DgzCSTPiK23/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-coco-1212",
+   "title": "Barrio Favela",
+   "cat": "serate",
+   "start": "2026-12-12",
+   "place": "Cocò Clubbing, Rogno",
+   "desc": "23–4, 12 € con drink.",
+   "url": "https://www.instagram.com/p/DgzCSTPiK23/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-decibel-1212",
+   "title": "Latin Night e liscio con orchestra",
+   "cat": "serate",
+   "start": "2026-12-12",
+   "place": "Decibel Club, Chignolo d’Isola",
+   "desc": "Dalle 22, 13 € con drink.",
+   "url": "https://www.instagram.com/p/DgzCSTPiK23/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-bobadilla-1213",
+   "title": "Aperitivo Martini",
+   "cat": "serate",
+   "start": "2026-12-13",
+   "place": "Bobadilla, Dalmine",
+   "desc": "19–1. 17 € donna, 22 € uomo con buffet e consumazione.",
+   "url": "https://www.instagram.com/p/DgzCSTPiK23/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-ninfea-1213",
+   "title": "Trash Party",
+   "cat": "serate",
+   "start": "2026-12-13",
+   "place": "Ninfea Social Club, Sorisole",
+   "desc": "Dalle 17.",
+   "url": "https://www.instagram.com/p/DgzCSTPiK23/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-decibel-1213",
+   "title": "Bachata Sensual e Latino 360",
+   "cat": "serate",
+   "start": "2026-12-13",
+   "place": "Decibel Club, Chignolo d’Isola",
+   "desc": "Dalle 21:30, donna omaggio entro le 22, poi 10 € con drink.",
+   "url": "https://www.instagram.com/p/DgzCSTPiK23/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-lab80-1213",
+   "title": "Le avventure di Pinocchio (Comencini)",
+   "cat": "spettacoli",
+   "start": "2026-12-13",
+   "place": "Lab 80, Bergamo",
+   "desc": "Per Santa Lucia, con in sala il burattino originale del film.",
+   "url": "https://www.instagram.com/p/DgwdcK-CKhE/",
+   "stato": "controllare"
+  },
+  {
+   "id": "nl-lab80-1211",
+   "title": "The North in anteprima",
+   "cat": "spettacoli",
+   "start": "2026-12-11",
+   "place": "Lab 80, Bergamo",
+   "desc": "Anteprima per la Giornata della montagna, evento Il Grande Sentiero Offroad. Orario non indicato.",
+   "url": "https://www.instagram.com/p/DgwdcK-CKhE/",
    "stato": "da-confermare"
   }
  ],
