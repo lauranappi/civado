@@ -73,6 +73,7 @@ h1{margin:0;font-size:clamp(44px,8vw,84px);line-height:.98;letter-spacing:-.04em
 .go{min-height:44px;border:1.5px solid var(--acc);border-radius:999px;padding:0 20px;font-weight:600;background:transparent;cursor:pointer}
 .go[aria-pressed=true]{background:var(--acc);color:var(--onacc)}
 .act a,.act .lnk{font-size:14px;font-weight:500;background:none;border:0;cursor:pointer;padding:10px 4px;text-decoration:underline}
+.sub{margin:-6px 0 8px;color:var(--mute);font-size:15px;max-width:640px}
 .empty{grid-column:1/-1;padding:44px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:22px}
 .cta{margin-top:56px;border-radius:28px;background:var(--panel);color:var(--onpanel);padding:clamp(28px,4vw,48px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px}
 .cta h2{margin:0 0 10px;font-size:clamp(26px,3.4vw,36px);letter-spacing:-.03em;line-height:1.1}
@@ -121,6 +122,12 @@ footer span:first-child{max-width:660px}
       <a id="fa" href="https://www.arte.it/calendario-arte/bergamo/2026/12/05/" target="_blank" rel="noopener">Vedi la fonte ↗</a>
     </div>
   </aside>
+</section>
+
+<section class="sec" id="corsi" hidden>
+  <div class="sec-h"><h2>Corsi in partenza</h2><span class="count" id="ccount"></span></div>
+  <p class="sub">Corsi a più incontri a Bergamo e provincia che iniziano nelle prossime settimane. Controlla iscrizioni e costi sulla fonte.</p>
+  <div class="grid" id="clist"></div>
 </section>
 
 <section class="sec" id="eventi">
@@ -209,24 +216,35 @@ function render(){
   res.sort((a,b)=>(a.start||"9999").localeCompare(b.start||"9999"));
   document.getElementById("count").textContent=res.length+(res.length===1?" evento":" eventi");
   const list=document.getElementById("list");list.innerHTML="";
-  if(!res.length){list.append(el("div","empty","Nessun evento con questi filtri. Prova a cambiarli o aggiungine uno."));return}
-  for(const e of res){
-    const [d,m,t]=stub(e);const c=CATS.find(x=>x[0]===e.cat)||CATS[0];
-    const card=el("article","tk");
-    const s=el("div","stub");s.append(el("div","day",d),el("div","mon",m),el("div","tail",t));
-    const b=el("div","body");
-    const cat=el("div","cat");const dot=el("i");dot.style.background=c[2];cat.append(dot,document.createTextNode(c[1]));
-    b.append(cat,el("h3","",e.title),el("div","place",e.place));
-    if(e.desc)b.append(el("div","desc",e.desc));
-    const st=e.mine?"mine":(e.stato||"da-confermare");b.append(el("span","flag "+({"controllato":"ok","mine":"me","controllare":"ck"}[st]||"tb"),{"controllato":"✓ controllato","mine":"inserito da te","controllare":"da controllare"}[st]||"date da confermare"));
-    const act=el("div","act");
-    const g=el("button","go",going.includes(e.id)?"✓ Ci vado":"Ci vado");g.setAttribute("aria-pressed",going.includes(e.id));
-    g.onclick=()=>{going=going.includes(e.id)?going.filter(x=>x!==e.id):[...going,e.id];save();render()};
-    act.append(g);
-    if(e.url){const a=el("a","","Fonte ↗");a.href=e.url;a.target="_blank";a.rel="noopener";act.append(a)}
-    if(e.mine){const x=el("button","lnk","Elimina");x.onclick=()=>{user=user.filter(u=>u.id!==e.id);save();render()};act.append(x)}
-    b.append(act);card.append(s,b);list.append(card);
-  }
+  if(!res.length){list.append(el("div","empty","Nessun evento con questi filtri. Prova a cambiarli o aggiungine uno."));renderCorsi(all);return}
+  for(const e of res)list.append(card(e));
+  renderCorsi(all);
+}
+function card(e){
+  const [d,m,t]=stub(e);const c=CATS.find(x=>x[0]===e.cat)||CATS[0];
+  const tk=el("article","tk");
+  const s=el("div","stub");s.append(el("div","day",d),el("div","mon",m),el("div","tail",t));
+  const b=el("div","body");
+  const cat=el("div","cat");const dot=el("i");dot.style.background=c[2];cat.append(dot,document.createTextNode(c[1]));
+  b.append(cat,el("h3","",e.title),el("div","place",e.place));
+  if(e.desc)b.append(el("div","desc",e.desc));
+  if(e.iscrizioni)b.append(el("div","desc","Iscrizioni: "+e.iscrizioni));
+  const st=e.mine?"mine":(e.stato||"da-confermare");b.append(el("span","flag "+({"controllato":"ok","mine":"me","controllare":"ck"}[st]||"tb"),{"controllato":"✓ controllato","mine":"inserito da te","controllare":"da controllare"}[st]||"date da confermare"));
+  const act=el("div","act");
+  const g=el("button","go",going.includes(e.id)?"✓ Ci vado":"Ci vado");g.setAttribute("aria-pressed",going.includes(e.id));
+  g.onclick=()=>{going=going.includes(e.id)?going.filter(x=>x!==e.id):[...going,e.id];save();render()};
+  act.append(g);
+  if(e.url){const a=el("a","","Fonte ↗");a.href=e.url;a.target="_blank";a.rel="noopener";act.append(a)}
+  if(e.mine){const x=el("button","lnk","Elimina");x.onclick=()=>{user=user.filter(u=>u.id!==e.id);save();render()};act.append(x)}
+  b.append(act);tk.append(s,b);return tk;
+}
+const CORSI_GIORNI=45;
+function renderCorsi(all){
+  const lim=new Date();lim.setDate(lim.getDate()+CORSI_GIORNI);const L=iso(lim);
+  const res=all.filter(e=>e.corso&&e.start&&e.start>=today&&e.start<=L).sort((a,b)=>a.start.localeCompare(b.start));
+  const sec=document.getElementById("corsi");sec.hidden=!res.length;
+  document.getElementById("ccount").textContent=res.length+(res.length===1?" corso":" corsi");
+  const l=document.getElementById("clist");l.innerHTML="";for(const e of res)l.append(card(e));
 }
 function chip(parent,label,n,on,fn){const b=el("button","chip");b.append(document.createTextNode(label));if(n!==null){const s=el("small","",n);b.append(s)}b.setAttribute("aria-pressed",on);b.onclick=fn;parent.append(b)}
 function renderChips(all){
