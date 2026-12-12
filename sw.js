@@ -1,6 +1,6 @@
 // Service worker di Ci Vado: app disponibile offline, eventi sempre aggiornati quando c'è rete.
-const VERSIONE = "civado-v1";
-const GUSCIO = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
+const VERSIONE = "civado-v2";
+const GUSCIO = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png", "icons/logo.svg"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(VERSIONE).then((c) => c.addAll(GUSCIO)).then(() => self.skipWaiting()));
