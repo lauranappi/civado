@@ -74,26 +74,34 @@
   },
   {
    "nome": "Sprint",
-   "tipo": "locale vicino allo stadio di Bergamo (indicazione di Laura)",
-   "pagine": [],
-   "note": "Indicato da Laura. Il nome da solo non porta a risultati affidabili: cercare 'Sprint Bergamo' insieme a via dello Stadio, bar, pub, discoteca. Se non c'è una pagina ufficiale chiara, non aggiungere eventi.",
-   "stato": "da-verificare",
-   "indirizzo": "zona stadio, Bergamo"
+   "tipo": "bar / trattoria / hi-fi bar davanti allo stadio",
+   "pagine": [
+    "https://www.ecodibergamo.it/stories/premium/bergamo-citta/allo-stadio-arriva-il-nuovo-locale-firmato-cece-e-simo-o_3387827_11/",
+    "https://www.tuttoatalanta.com/altre-news/a-bergamo-nasce-sprint-il-nuovo-spazio-sportivo-e-gourmet-firmato-cece-e-simo-123829"
+   ],
+   "note": "Indicato da Laura. Identificato come «Sprint – Bottega. Trattoria. Hi-Fi bar» (gruppo Cece e Simo), secondo articoli di ottobre 2025. Nessun sito ufficiale trovato: aggiungere eventi solo se la fonte è chiara.",
+   "stato": "trovato",
+   "indirizzo": "Viale Giulio Cesare, Bergamo"
   },
   {
    "nome": "Costez (Casa Costez / Hotel Costez)",
-   "tipo": "locale/hotel, forse in provincia di Brescia (indicazione di Laura)",
-   "pagine": [],
-   "note": "Indicato da Laura. Il nome da solo non porta a risultati affidabili: cercare 'Costez' con Brescia e provincia. Se non c'è una pagina ufficiale chiara, non aggiungere eventi.",
-   "stato": "da-verificare"
+   "tipo": "locale serale (Casa Costez, Bergamo) e Hotel Costez (provincia di Brescia)",
+   "pagine": [
+    "https://costez.club/"
+   ],
+   "note": "Sito ufficiale costez.club (verificato il 12/12/2026). Hotel Costez è in provincia di Brescia, fuori zona: nel place indicare sempre il comune reale.",
+   "stato": "trovato",
+   "indirizzo": "Casa Costez: piazza Dante, Bergamo · Hotel Costez: via Pertini 2, Cazzago San Martino (BS)"
   },
   {
    "nome": "Bobadilla",
-   "tipo": "locale a Dalmine (indicazione di Laura)",
-   "pagine": [],
-   "note": "Confermato da Laura che è a Dalmine. Cercare 'Bobadilla Dalmine' e il sito o profilo ufficiale.",
-   "stato": "da-verificare",
-   "indirizzo": "Dalmine (BG)"
+   "tipo": "discoteca / ristorante",
+   "pagine": [
+    "https://bobadilla.it/"
+   ],
+   "note": "Sito ufficiale bobadilla.it. Aperture di venerdì, sabato e domenica ricorrenti.",
+   "stato": "trovato",
+   "indirizzo": "Via Pascolo 34, Dalmine (BG)"
   }
  ]
 }
